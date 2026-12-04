@@ -37,3 +37,48 @@ export function interpolatePoint(
     lng: a.lng + (b.lng - a.lng) * t,
   }
 }
+
+/**
+ * Punto intermedio de una polilínea `[lat, lng]` según un progreso de 0 a 1.
+ * Recorre los segmentos reales de la ruta para que el auto siga las calles en
+ * lugar de cortar en línea recta entre origen y destino.
+ */
+export function pointAlongPath(
+  path: Array<[number, number]>,
+  t: number,
+): { lat: number; lng: number } | null {
+  if (path.length === 0) return null
+  if (path.length === 1) return { lat: path[0][0], lng: path[0][1] }
+
+  const clamped = Math.min(1, Math.max(0, t))
+  const segmentLengths: number[] = []
+  let total = 0
+
+  for (let index = 1; index < path.length; index += 1) {
+    const length = haversineKm(
+      { lat: path[index - 1][0], lng: path[index - 1][1] },
+      { lat: path[index][0], lng: path[index][1] },
+    )
+    segmentLengths.push(length)
+    total += length
+  }
+
+  if (total === 0) return { lat: path[0][0], lng: path[0][1] }
+
+  let remaining = clamped * total
+  for (let index = 0; index < segmentLengths.length; index += 1) {
+    const length = segmentLengths[index]
+    const isLast = index === segmentLengths.length - 1
+    if (remaining <= length || isLast) {
+      const ratio = length === 0 ? 0 : Math.min(1, remaining / length)
+      return {
+        lat: path[index][0] + (path[index + 1][0] - path[index][0]) * ratio,
+        lng: path[index][1] + (path[index + 1][1] - path[index][1]) * ratio,
+      }
+    }
+    remaining -= length
+  }
+
+  const last = path[path.length - 1]
+  return { lat: last[0], lng: last[1] }
+}

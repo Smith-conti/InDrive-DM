@@ -98,6 +98,12 @@ export interface FlowState {
   revealed: number
   agreedFare?: number
   stage?: TripStage
+  /** Momento en que comenzó la etapa actual; alimenta la animación automática. */
+  stageStartedAt?: string
+  /** Instante en que se pausó la etapa; congela el auto y la barra de avance. */
+  stagePausedAt?: string
+  /** Si es `false`, la simulación espera al botón manual. Por defecto avanza sola. */
+  autoAdvance?: boolean
 }
 
 export interface AppData {

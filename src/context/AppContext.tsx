@@ -44,6 +44,7 @@ import { formatPEN } from '@/utils/format'
 import { nextIncidentCode, nextTripCode, uid } from '@/utils/id'
 import { generateOffers } from '@/utils/offers'
 import { routeDistanceKm } from '@/utils/geo'
+import { STAGE_DURATION_MS, resumeStageStartedAt } from '@/utils/flow'
 
 export const IDLE_FLOW: FlowState = { status: 'idle', offers: [], revealed: 0 }
 
@@ -85,6 +86,7 @@ interface AppContextValue {
   ) => void
   cancelTripByAdmin: (tripId: string, reason: string) => void
   setReduceMotion: (value: boolean) => void
+  setAutoAdvance: (value: boolean) => void
 }
 
 const AppContext = createContext<AppContextValue | null>(null)
@@ -144,7 +146,17 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [trips, setTrips] = useState<Trip[]>(initialData.trips)
   const [drivers, setDrivers] = useState<Driver[]>(initialData.drivers)
   const [incidents, setIncidents] = useState<Incident[]>(initialData.incidents)
-  const [flow, setFlow] = useState<FlowState>(() => loadFlow() ?? IDLE_FLOW)
+  const [flow, setFlow] = useState<FlowState>(() => {
+    const stored = loadFlow() ?? IDLE_FLOW
+    if (stored.status !== 'confirmed' || !stored.stage) return stored
+    // Los flujos guardados antes de la simulación automática no tienen marca de
+    // inicio; se normalizan para que el recorrido continúe al recargar.
+    return {
+      ...stored,
+      autoAdvance: stored.autoAdvance ?? true,
+      stageStartedAt: stored.stageStartedAt ?? new Date().toISOString(),
+    }
+  })
   const [settings, setSettings] = useState<Settings>(() => loadSettings())
 
   // Repone en disco las colecciones que faltaban al abrir la app. Se comprueba
@@ -376,6 +388,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
         status: 'confirmed',
         agreedFare: offer.price,
         stage: 'arriving',
+        stageStartedAt: now,
+        autoAdvance: true,
         offers: flow.offers.map((item) =>
           item.id === offerId
             ? { ...item, status: 'accepted' }
@@ -462,7 +476,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     const now = new Date().toISOString()
 
     if (flow.stage === 'arriving') {
-      setFlow({ ...flow, stage: 'arrived' })
+      setFlow({
+        ...flow,
+        stage: 'arrived',
+        stageStartedAt: now,
+        stagePausedAt: undefined,
+      })
       push('El conductor llegó al punto de recogida.', 'info')
       return
     }
@@ -475,7 +494,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
             : item,
         ),
       )
-      setFlow({ ...flow, stage: 'in_trip' })
+      setFlow({
+        ...flow,
+        stage: 'in_trip',
+        stageStartedAt: now,
+        stagePausedAt: undefined,
+      })
       push('Viaje iniciado. ¡Buen viaje!', 'success')
       return
     }
@@ -501,9 +525,24 @@ export function AppProvider({ children }: { children: ReactNode }) {
         ),
       )
     }
-    setFlow({ ...flow, status: 'completed' })
+    setFlow({ ...flow, status: 'completed', stagePausedAt: undefined })
     push('Viaje finalizado. El pago simulado se registró correctamente.', 'success')
   }, [flow, push, trips])
+
+  // Avanza el recorrido automáticamente. La marca `stageStartedAt` permite
+  // calcular el tiempo restante sin reiniciar el temporizador en cada render.
+  useEffect(() => {
+    if (flow.status !== 'confirmed' || !flow.stage) return
+    if (flow.autoAdvance === false) return
+
+    const startedAt = flow.stageStartedAt
+      ? new Date(flow.stageStartedAt).getTime()
+      : Date.now()
+    const duration = STAGE_DURATION_MS[flow.stage]
+    const remaining = Math.max(0, startedAt + duration - Date.now())
+    const timer = setTimeout(() => advanceStage(), remaining)
+    return () => clearTimeout(timer)
+  }, [advanceStage, flow.autoAdvance, flow.stage, flow.stageStartedAt, flow.status])
 
   const cancelTrip = useCallback(
     (reason: string) => {
@@ -696,6 +735,34 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setSettings({ reduceMotion: value })
   }, [])
 
+  const setAutoAdvance = useCallback((value: boolean) => {
+    setFlow((current) => {
+      if (current.status !== 'confirmed') return { ...current, autoAdvance: value }
+      const now = Date.now()
+
+      if (!value) {
+        // Pausa: guarda el instante exacto para congelar auto y barra.
+        return {
+          ...current,
+          autoAdvance: false,
+          stagePausedAt: new Date(now).toISOString(),
+        }
+      }
+
+      // Reanuda desde el mismo avance, descontando el tiempo en pausa.
+      return {
+        ...current,
+        autoAdvance: true,
+        stageStartedAt: resumeStageStartedAt(
+          current.stageStartedAt,
+          current.stagePausedAt,
+          now,
+        ),
+        stagePausedAt: undefined,
+      }
+    })
+  }, [])
+
   const activeTrip = useMemo(
     () => trips.find((trip) => trip.id === flow.tripId) ?? null,
     [flow.tripId, trips],
@@ -725,6 +792,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       updateIncidentStatus,
       cancelTripByAdmin,
       setReduceMotion,
+      setAutoAdvance,
     }),
     [
       acceptOffer,
@@ -743,6 +811,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       rejectOffer,
       requestMoreOffers,
       resetDemo,
+      setAutoAdvance,
       setDriverAvailability,
       settings,
       setReduceMotion,

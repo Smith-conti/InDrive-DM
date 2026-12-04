@@ -183,6 +183,8 @@ El proyecto está preparado para un despliegue estático:
 - Regla de negociación por conductor: si la tarifa es muy baja, algunos no responden; al subirla aparecen nuevas propuestas.
 - Confirmación con conductor, vehículo, placa, calificación y tiempo de llegada.
 - Estados del viaje: conductor en camino → en el punto de recogida → viaje en curso → finalizado.
+- **Recorrido automático:** al confirmar, el auto avanza solo sobre la geometría de la ruta (calles de OSRM o trazado aproximado) y cambia de etapa sin clics (≈8 s en camino, ≈4 s en recogida y ≈14 s en viaje).
+- Control del avance: interruptor **Auto** para pausar/reanudar en el mismo punto y botón **Avanzar ahora** para adelantar la etapa.
 - Cancelación con motivo y confirmación, tanto en búsqueda como con viaje confirmado.
 - Resumen final con tarifa, distancia, duración simulada y método de pago.
 - Valoración de 1 a 5 estrellas con comentario opcional.
@@ -210,7 +212,7 @@ El proyecto está preparado para un despliegue estático:
 
 - Diseño responsivo verificado en 375, 768, 1024 y 1440 px, sin desplazamiento horizontal.
 - Navegación inferior en móvil y panel lateral en escritorio para el módulo administrativo.
-- Mapa Leaflet con marcadores, **trazado que sigue las calles** mediante OSRM, encuadre automático, caché de rutas y **estado alternativo** con línea aproximada y reintento.
+- Mapa Leaflet con marcadores, **trazado que sigue las calles** mediante OSRM, **auto animado que recorre la ruta automáticamente**, encuadre automático, caché de rutas y **estado alternativo** con línea aproximada y reintento.
 - Toasts accesibles (`role="status"`), diálogos modales con foco y cierre con `Esc`.
 - Movimiento reducido por preferencia del sistema y por interruptor manual.
 - Persistencia tras recargar y sincronización entre pestañas.
@@ -284,9 +286,10 @@ Las rutas del flujo redirigen al estado correcto: si existe una negociación o u
 Resultados ejecutados en este entorno:
 
 - `npm run typecheck`: **sin errores**.
-- `npm test`: **26 pruebas aprobadas** en 4 archivos (tarifas, geometría, ofertas, métricas/filtros, flujo y códigos).
+- `npm test`: **37 pruebas aprobadas** en 6 archivos (tarifas, geometría, ofertas, métricas/filtros, alertas, flujo automático y códigos).
 - `npm run build`: **compilación correcta**, sin advertencias de tamaño. El build separa dependencias en chunks (`react-vendor`, `map-vendor`, `chart-vendor`, `icons-vendor`) para mejorar el caché del navegador.
 - Verificación funcional en navegador del flujo completo del pasajero, la persistencia tras recargar, la gestión administrativa, la creación/resolución de incidencias y el restablecimiento de datos.
+- Verificación de la simulación automática: el marcador del conductor se mueve solo sobre la ruta, el viaje finaliza sin clics, la pausa congela auto y barra de avance, y «Avanzar ahora» cambia de etapa.
 - Verificación de layout en 375, 768, 1024 y 1440 px para `/app` y `/admin`, sin desbordamiento horizontal.
 
 No se incluyen resultados de pruebas que no hayan sido ejecutadas.
@@ -302,6 +305,7 @@ No se incluyen resultados de pruebas que no hayan sido ejecutadas.
 - El mapa requiere conexión para cargar teselas y trazar rutas por calles; existe un estado alternativo con línea aproximada, pero no un mapa offline completo.
 - El trazado depende del servicio público de OSRM; si falla o limita las peticiones, se usa la línea aproximada.
 - Las notificaciones push, el GPS real y la geocodificación quedan fuera del alcance.
+- El avance automático usa duraciones fijas y una posición calculada sobre la ruta; no representa tráfico, velocidad ni ubicación GPS real.
 - La accesibilidad se implementó con criterios WCAG 2.2 AA, pero no se realizó una auditoría formal.
 - Las dependencias se separan en chunks de vendor, pero no hay carga diferida por ruta; una versión futura podría dividir además las páginas del panel y el mapa.
 

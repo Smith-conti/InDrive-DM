@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import type { FlowState } from '@/types'
-import { flowPath, stageIndex } from '@/utils/flow'
+import {
+  STAGE_DURATION_MS,
+  flowPath,
+  resumeStageStartedAt,
+  stageIndex,
+  stageProgress,
+  stageRemainingSeconds,
+} from '@/utils/flow'
 import { nextIncidentCode, nextTripCode } from '@/utils/id'
 
 const idle: FlowState = { status: 'idle', offers: [], revealed: 0 }
@@ -19,6 +26,42 @@ describe('máquina de estados del flujo', () => {
     expect(stageIndex('arrived')).toBe(1)
     expect(stageIndex('in_trip')).toBe(2)
     expect(stageIndex(undefined)).toBe(-1)
+  })
+})
+
+describe('avance automático de la simulación', () => {
+  const start = '2026-05-10T12:00:00.000Z'
+  const startMs = new Date(start).getTime()
+
+  it('calcula el progreso de la etapa y lo limita entre 0 y 1', () => {
+    expect(stageProgress('arriving', start, startMs)).toBe(0)
+    expect(
+      stageProgress('arriving', start, startMs + STAGE_DURATION_MS.arriving / 2),
+    ).toBeCloseTo(0.5)
+    expect(
+      stageProgress('arriving', start, startMs + STAGE_DURATION_MS.arriving * 3),
+    ).toBe(1)
+    expect(stageProgress('arriving', start, startMs - 1000)).toBe(0)
+    expect(stageProgress(undefined, start, startMs)).toBe(0)
+  })
+
+  it('calcula los segundos restantes de la etapa', () => {
+    expect(stageRemainingSeconds('arriving', start, startMs)).toBe(8)
+    expect(stageRemainingSeconds('arriving', start, startMs + 4000)).toBe(4)
+    expect(stageRemainingSeconds('arriving', start, startMs + 60000)).toBe(0)
+  })
+
+  it('congela el avance durante la pausa y lo reanuda en el mismo punto', () => {
+    const pausedAt = startMs + 3000
+    // La UI usa el instante de pausa como reloj: el progreso queda congelado.
+    const frozen = stageProgress('arriving', start, pausedAt)
+    expect(frozen).toBeCloseTo(3 / 8)
+
+    // Al reanudar, la marca se desplaza para conservar el 37.5 % recorrido.
+    const resumedAt = pausedAt + 20000
+    const resumed = resumeStageStartedAt(start, new Date(pausedAt).toISOString(), resumedAt)
+    expect(stageProgress('arriving', resumed, resumedAt)).toBeCloseTo(3 / 8)
+    expect(stageRemainingSeconds('arriving', resumed, resumedAt)).toBe(5)
   })
 })
 

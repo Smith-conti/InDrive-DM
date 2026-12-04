@@ -16,7 +16,6 @@ import {
 } from 'lucide-react'
 import { useApp } from '@/context/AppContext'
 import { useToast } from '@/context/ToastContext'
-import { getLocation } from '@/data/locations'
 import { Card, CardHeader } from '@/components/ui/Card'
 import { Button } from '@/components/ui/Button'
 import { Badge } from '@/components/ui/Badge'
@@ -30,8 +29,12 @@ import { TripProgress } from '@/components/passenger/TripProgress'
 import { CancelTripDialog } from '@/components/passenger/CancelTripDialog'
 import { PaymentBadge, TripStatusBadge } from '@/components/ui/StatusBadges'
 import { formatDateTime, formatDistance, formatPEN } from '@/utils/format'
-import { interpolatePoint } from '@/utils/geo'
+import {
+  stageProgress,
+  stageRemainingSeconds,
+} from '@/utils/flow'
 import { STAGE_LABELS } from '@/types'
+import { cn } from '@/utils/cn'
 
 export function TripPage() {
   const navigate = useNavigate()
@@ -43,12 +46,14 @@ export function TripPage() {
     cancelTrip,
     rateTrip,
     finishFlow,
+    setAutoAdvance,
   } = useApp()
   const { push } = useToast()
 
   const [cancelOpen, setCancelOpen] = useState(false)
   const [rating, setRating] = useState(activeTrip?.rating ?? 0)
   const [comment, setComment] = useState(activeTrip?.ratingComment ?? '')
+  const [now, setNow] = useState(() => Date.now())
 
   useEffect(() => {
     if (activeTrip?.rating) setRating(activeTrip.rating)
@@ -57,6 +62,16 @@ export function TripPage() {
   useEffect(() => {
     if (activeTrip?.ratingComment) setComment(activeTrip.ratingComment)
   }, [activeTrip?.ratingComment])
+
+  // Refresca la posición del auto y el contador mientras el viaje está activo.
+  // Con el avance pausado no hace falta repintar: la UI usa el reloj congelado.
+  useEffect(() => {
+    if (flow.status !== 'confirmed' || flow.autoAdvance === false) return
+    const tick = () => setNow(Date.now())
+    tick()
+    const timer = setInterval(tick, 500)
+    return () => clearInterval(timer)
+  }, [flow.autoAdvance, flow.status])
 
   if (flow.status !== 'confirmed' && flow.status !== 'completed') {
     return <Navigate to="/app" replace />
@@ -68,25 +83,30 @@ export function TripPage() {
   const driver = drivers.find((item) => item.id === activeTrip.driverId)
   const acceptedOffer = flow.offers.find((offer) => offer.status === 'accepted')
   const etaMin = acceptedOffer?.etaMin ?? 4
-  const origin = getLocation(activeTrip.originId)
-  const destination = getLocation(activeTrip.destinationId)
 
-  const driverPosition =
-    flow.status === 'confirmed' && origin && destination
-      ? interpolatePoint(
-          origin,
-          destination,
-          flow.stage === 'in_trip' ? 0.55 : flow.stage === 'arrived' ? 0 : 0.06,
-        )
-      : null
+  const autoAdvance = flow.autoAdvance !== false
+  const stageStartedAt = flow.stageStartedAt ?? activeTrip.updatedAt
+  // Con la simulación pausada se usa el instante de pausa como reloj, de modo
+  // que el auto y la barra quedan realmente detenidos.
+  const pausedAt = flow.stagePausedAt
+    ? new Date(flow.stagePausedAt).getTime()
+    : null
+  const clock = !autoAdvance && pausedAt != null ? pausedAt : now
+  const progress = stageProgress(flow.stage, stageStartedAt, clock)
+  const remainingSeconds = stageRemainingSeconds(flow.stage, stageStartedAt, clock)
 
   const stageLabel = STAGE_LABELS[flow.stage ?? 'arriving']
-  const primaryAction =
+  const nextIcon = flow.stage === 'arriving' ? MapPin : flow.stage === 'arrived' ? CarFront : Flag
+  const manualLabel =
     flow.stage === 'arriving'
-      ? { label: 'Simular llegada del conductor', icon: MapPin }
+      ? 'Simular llegada del conductor'
       : flow.stage === 'arrived'
-        ? { label: 'Iniciar viaje', icon: CarFront }
-        : { label: 'Finalizar viaje', icon: Flag }
+        ? 'Iniciar viaje'
+        : 'Finalizar viaje'
+  const primaryAction = {
+    label: autoAdvance ? 'Avanzar ahora' : manualLabel,
+    icon: nextIcon,
+  }
   const PrimaryIcon = primaryAction.icon
 
   const handleRate = () => {
@@ -274,7 +294,7 @@ export function TripPage() {
       <PageHeader
         eyebrow={`Viaje ${activeTrip.code}`}
         title="Tu viaje está confirmado"
-        description="La simulación avanza por estados. Puedes cancelar antes de finalizar, previa confirmación."
+        description="La simulación avanza automáticamente: el auto recorre la ruta y cambia de estado. Puedes adelantar el siguiente estado o pausar el avance."
         actions={<TripStatusBadge status={activeTrip.status} />}
       />
 
@@ -283,7 +303,8 @@ export function TripPage() {
           <MapView
             originId={activeTrip.originId}
             destinationId={activeTrip.destinationId}
-            driverPosition={driverPosition}
+            driverProgress={progress}
+            driverStage={flow.stage ?? null}
             className="h-56 lg:h-72"
           />
 
@@ -333,12 +354,55 @@ export function TripPage() {
               </div>
 
               <div className="mt-4 rounded-xl border border-ink/10 bg-surface2 p-3">
-                <p className="text-xs font-semibold uppercase tracking-wide text-muted">
-                  Estado actual
-                </p>
-                <p className="mt-0.5 text-sm font-semibold text-ink">{stageLabel}</p>
-                <p className="text-xs text-muted">
-                  Usa el botón principal para avanzar al siguiente estado de la simulación.
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-muted">
+                      Estado actual
+                    </p>
+                    <p className="mt-0.5 text-sm font-semibold text-ink">{stageLabel}</p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs font-semibold text-muted">Auto</span>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={autoAdvance}
+                      aria-label="Avance automático del recorrido"
+                      onClick={() => setAutoAdvance(!autoAdvance)}
+                      className={cn(
+                        'relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors',
+                        autoAdvance ? 'bg-brand-strong' : 'bg-ink/20',
+                      )}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className={cn(
+                          'inline-block h-4 w-4 transform rounded-full bg-white shadow transition-transform',
+                          autoAdvance ? 'translate-x-6' : 'translate-x-1',
+                        )}
+                      />
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-ink/10"
+                  role="progressbar"
+                  aria-label="Avance de la etapa actual"
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-valuenow={Math.round(progress * 100)}
+                >
+                  <div
+                    className="h-full rounded-full bg-brand-strong transition-[width] duration-500 ease-linear"
+                    style={{ width: `${Math.round(progress * 100)}%` }}
+                  />
+                </div>
+
+                <p className="mt-1.5 text-xs text-muted">
+                  {autoAdvance
+                    ? `El auto avanza solo por la ruta. Próximo estado en ~${remainingSeconds} s.`
+                    : 'Avance automático pausado. Usa el botón para pasar al siguiente estado.'}
                 </p>
               </div>
 

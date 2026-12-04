@@ -4,6 +4,7 @@ import L from 'leaflet'
 import { MapPinOff, RefreshCw } from 'lucide-react'
 import { CUSCO_CENTER, getLocation } from '@/data/locations'
 import { fetchStreetRoute } from '@/services/routing'
+import { pointAlongPath } from '@/utils/geo'
 import { Button } from '@/components/ui/Button'
 import { cn } from '@/utils/cn'
 
@@ -12,7 +13,10 @@ type RouteStatus = 'idle' | 'loading' | 'streets' | 'fallback'
 interface MapViewProps {
   originId?: string
   destinationId?: string
-  driverPosition?: { lat: number; lng: number } | null
+  /** Progreso de 0 a 1 del auto dentro de la etapa actual. */
+  driverProgress?: number | null
+  /** Etapa que determina cómo se interpreta el progreso del auto. */
+  driverStage?: 'arriving' | 'arrived' | 'in_trip' | null
   className?: string
   label?: string
 }
@@ -65,7 +69,8 @@ function MapFocus({ points }: { points: Array<[number, number]> }) {
 export function MapView({
   originId,
   destinationId,
-  driverPosition,
+  driverProgress,
+  driverStage,
   className,
   label = 'Mapa de la ruta en Cusco',
 }: MapViewProps) {
@@ -154,9 +159,8 @@ export function MapView({
     const list: Array<[number, number]> = []
     if (origin) list.push([origin.lat, origin.lng])
     if (destination) list.push([destination.lat, destination.lng])
-    if (driverPosition) list.push([driverPosition.lat, driverPosition.lng])
     return list
-  }, [destination, driverPosition, origin])
+  }, [destination, origin])
 
   const straightRoute = useMemo<Array<[number, number]>>(
     () =>
@@ -170,6 +174,28 @@ export function MapView({
   )
 
   const routeGeometry = streetRoute ?? straightRoute
+
+  const driverT = useMemo(() => {
+    if (driverProgress == null || !driverStage) return null
+    const clamped = Math.min(1, Math.max(0, driverProgress))
+    if (driverStage === 'arriving') return 0.14 * (1 - clamped)
+    if (driverStage === 'arrived') return 0
+    if (driverStage === 'in_trip') return clamped
+    return null
+  }, [driverProgress, driverStage])
+
+  const driverPoint = useMemo(
+    () => (driverT == null ? null : pointAlongPath(routeGeometry, driverT)),
+    [driverT, routeGeometry],
+  )
+
+  const driverTitle =
+    driverStage === 'arriving'
+      ? 'Conductor en camino'
+      : driverStage === 'arrived'
+        ? 'Conductor en el punto de recogida'
+        : 'Viaje en curso'
+
   const focusPoints = useMemo(
     () => (streetRoute && streetRoute.length >= 2 ? streetRoute : points),
     [points, streetRoute],
@@ -239,7 +265,7 @@ export function MapView({
       <MapContainer
         center={[CUSCO_CENTER.lat, CUSCO_CENTER.lng]}
         zoom={13}
-        scrollWheelZoom={false}
+        scrollWheelZoom
         zoomAnimation={false}
         fadeAnimation={false}
         markerZoomAnimation={false}
@@ -289,11 +315,11 @@ export function MapView({
             title={`Destino: ${destination.name}`}
           />
         )}
-        {driverPosition && (
+        {driverPoint && (
           <Marker
-            position={[driverPosition.lat, driverPosition.lng]}
+            position={[driverPoint.lat, driverPoint.lng]}
             icon={icons.driver}
-            title="Conductor en camino"
+            title={driverTitle}
           />
         )}
 

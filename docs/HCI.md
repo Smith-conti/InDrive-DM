@@ -109,8 +109,8 @@ Familia principal: **Roboto**, con respaldo en `Segoe UI`, `system-ui`, `-apple-
 | **Teclado y ratón** | Orden de tabulación lógico, `Enter` para enviar/confirmar tarifa, `Esc` para cerrar diálogos, foco visible. |
 | **Formularios** | Selects de origen/destino, entrada numérica de tarifa, radios de pago, campos de incidencia y resolución. |
 | **Menús** | Navegación superior del pasajero, panel lateral administrativo, menú móvil desplegable y menús `<select>`. |
-| **Manipulación directa del mapa** | Zoom, arrastre y encuadre automático de la ruta; el desplazamiento con rueda está desactivado para no secuestrar el scroll. |
-| **Retroalimentación visual** | Cambios de estado, hover, active, spinners, barras de progreso, badges y animaciones discretas. |
+| **Manipulación directa del mapa** | Zoom con la rueda del ratón, botones `+`/`−`, pellizco táctil, arrastre y encuadre automático de la ruta. |
+| **Retroalimentación visual** | Cambios de estado, hover, active, spinners, barras de progreso, auto que recorre la ruta, badges y animaciones discretas. |
 | **Notificaciones** | Toasts con `role="status"`, mensajes de error con `role="alert"` y avisos contextuales. |
 | **Multimodal** | El contenido es compatible con lectores de pantalla y navegación por teclado; los estados se comunican con texto, icono y color. |
 
@@ -131,10 +131,11 @@ idle
         │     └─ cancelar → idle (viaje cancelado)
         └─ sin ofertas → offers (estado vacío con acción para subir tarifa)
 
-confirmed (arriving)
-  ├─ avanzar → arrived
-  ├─ avanzar → in_trip
-  ├─ avanzar → finalizado + completed
+confirmed (arriving) — avance automático ≈8 s
+  ├─ auto/«Avanzar ahora» → arrived — ≈4 s
+  ├─ auto/«Avanzar ahora» → in_trip — ≈14 s
+  ├─ auto/«Avanzar ahora» → finalizado + completed
+  ├─ pausar «Auto» → congela auto y barra; reanudar continúa en el mismo punto
   └─ cancelar → idle (viaje cancelado + incidencia)
 
 completed
@@ -149,6 +150,7 @@ completed
 - **Ofertas:** cada conductor tiene un `offerFactor`. El precio ofrecido es la tarifa propuesta ajustada por ese factor, redondeada a S/ 0.10.
 - **Umbral:** si la tarifa propuesta es muy baja respecto de la sugerida, los conductores con expectativas altas no responden.
 - **Progresión:** las ofertas se revelan de forma escalonada (≈1.5 s y luego ≈1.3 s) para simular la búsqueda.
+- **Recorrido automático:** al confirmar la oferta, el auto se mueve sobre la geometría de la ruta y las etapas avanzan solas con duraciones fijas (≈8 s, 4 s y 14 s). El interruptor «Auto» pausa la simulación usando el instante de pausa como reloj —el auto y la barra quedan detenidos— y al reanudar conserva el porcentaje recorrido. «Avanzar ahora» permite adelantar la etapa sin esperar.
 - **Disponibilidad:** al aceptar una oferta el conductor pasa a no disponible; al finalizar o cancelar vuelve a disponible.
 - **Incidencias:** una cancelación de un viaje confirmado —por pasajero u operador— crea una incidencia de seguimiento.
 
@@ -158,7 +160,7 @@ completed
 2. **Espera:** el cronómetro y el mensaje reducen la incertidumbre.
 3. **Negociación:** las tarjetas comparan conductor, vehículo, calificación, tiempo y precio.
 4. **Confirmación:** el usuario ve claramente qué conductor aceptó y a qué precio.
-5. **Viaje:** el progreso por etapas y el botón principal indican qué ocurre y qué hacer.
+5. **Viaje:** el auto recorre la ruta automáticamente, el progreso por etapas y el contador muestran qué ocurre, y el interruptor Auto o «Avanzar ahora» mantienen el control en manos del usuario.
 6. **Cierre:** el resumen y la calificación cierran el ciclo y alimentan el historial.
 
 ---
