@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 167 233 47;
+  --brand-strong: 143 209 29;
+  --ink: 32 33 36;
+  --surface: 255 255 255;
+  --surface-2: 241 243 245;
+  --danger: 220 38 38;
+  --danger-strong: 185 28 28;
+  --muted: 91 97 110;
+  --warning: 180 83 9;
+  --warning-bg: 254 243 199;
+  --info: 29 78 216;
+  --info-bg: 219 234 254;
+  --success: 21 128 61;
+  --success-bg: 220 252 231;
+  --focus: 32 33 36;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface2 text-ink antialiased;
+    font-family: Roboto, 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 3px solid rgb(var(--focus));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: rgb(var(--brand));
+  }
+
+  ::selection {
+    background: rgb(var(--brand));
+    color: rgb(var(--ink));
+  }
+}
+
+@layer components {
+  .skip-link {
+    @apply sr-only;
+  }
+
+  .skip-link:focus {
+    @apply not-sr-only fixed left-4 top-4 z-[1000] rounded-lg bg-ink px-4 py-3 text-sm font-semibold text-white;
+  }
+}
+
+/* Leaflet integration */
+.leaflet-container {
+  font: inherit;
+  background: #e6ecef;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px;
+}
+
+.leaflet-control-attribution a {
+  color: #1d4ed8;
+}
+
+.leaflet-bar a {
+  min-width: 36px;
+  min-height: 36px;
+  line-height: 36px;
+  color: #202124;
+}
+
+.map-pin {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  border: 3px solid #202124;
+  background: #a7e92f;
+  color: #202124;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px -6px rgba(32, 33, 36, 0.65);
+}
+
+.map-pin--driver {
+  background: #202124;
+  color: #a7e92f;
+  border-color: #a7e92f;
+}
+
+.map-pin--destination {
+  background: #ffffff;
+}
+
+@keyframes pulse-soft {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.22s ease-out both;
+}
+
+/* Reduced motion: system preference and in-app setting */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html[data-reduce-motion='true'] *,
+html[data-reduce-motion='true'] *::before,
+html[data-reduce-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
