@@ -1,0 +1,32 @@
+ID,Componente,Color texto,Color fondo,Contraste,Umbral,Resultado,Tipo,Uso
+C-01,"Texto principal sobre tarjeta",#202124,#FFFFFF,16.10,4.5,Cumple,"Texto normal",Real
+C-02,"Texto principal sobre fondo general",#202124,#F1F3F5,14.47,4.5,Cumple,"Texto normal",Real
+C-03,"Texto secundario sobre tarjeta",#5B616E,#FFFFFF,6.21,4.5,Cumple,"Texto normal",Real
+C-04,"Texto secundario sobre fondo general / badge neutral",#5B616E,#F1F3F5,5.59,4.5,Cumple,"Texto normal",Real
+C-05,"Botón primario (marca)",#202124,#A7E92F,10.99,4.5,Cumple,"Texto normal",Real
+C-06,"Botón primario en hover/active",#202124,#8FD11D,8.67,4.5,Cumple,"Texto normal",Real
+C-07,"Botón secundario oscuro",#FFFFFF,#202124,16.10,4.5,Cumple,"Texto normal",Real
+C-08,"Botón destructivo",#FFFFFF,#DC2626,4.83,4.5,Cumple,"Texto normal",Real
+C-09,"Botón destructivo en hover",#FFFFFF,#B91C1C,6.47,4.5,Cumple,"Texto normal",Real
+C-10,"Alerta de advertencia / incidencias abiertas",#B45309,#FEF3C7,4.51,4.5,Cumple,"Texto normal",Real
+C-11,"Alerta informativa / badge info",#1D4ED8,#DBEAFE,5.49,4.5,Cumple,"Texto normal",Real
+C-12,"Estado de éxito / badge success",#15803D,#DCFCE7,4.57,4.5,Cumple,"Texto normal",Real
+C-13,"Badge de peligro (texto danger-strong sobre danger/10)",#B91C1C,#FCE9E9,5.54,4.5,Cumple,"Texto normal",Real
+C-14,"Badge de marca (texto ink sobre brand/25)",#202124,#E9FACB,14.57,4.5,Cumple,"Texto normal",Real
+C-15,"Enlace informativo sobre blanco",#1D4ED8,#FFFFFF,6.70,4.5,Cumple,"Texto normal",Real
+C-16,"Subtítulo de búsqueda (blanco/70 sobre ink)",#BCBCBD,#202124,8.48,4.5,Cumple,"Texto normal",Real
+C-17,"Etiquetas de búsqueda (blanco/60 sobre blanco/10 sobre ink)",#AFAFB0,#36373A,5.43,4.5,Cumple,"Texto normal",Real
+C-18,"Placeholder de campos (muted/70 sobre blanco)",#8C909A,#FFFFFF,3.20,4.5,No cumple,"Texto normal",Real
+C-19,"Botón outline de cancelación (danger-strong sobre blanco)",#B91C1C,#FFFFFF,6.47,4.5,Cumple,"Texto normal",Real
+C-20,"Navegación activa del pasajero (ink sobre brand/30)",#202124,#E5F8C1,14.20,4.5,Cumple,"Texto normal",Real
+C-21,"Estrella seleccionada (brand-strong sobre blanco)",#8FD11D,#FFFFFF,1.86,3.0,No cumple,"Componente gráfico / estado",Real
+C-22,"Estrella vacía (ink/25 sobre blanco)",#C7C8C8,#FFFFFF,1.68,3.0,No cumple,"Componente gráfico / estado",Real
+C-23,"Indicador de foco (outline ink sobre blanco)",#202124,#FFFFFF,16.10,3.0,Cumple,"Componente gráfico / estado",Real
+C-24,"Indicador de foco sobre fondo oscuro (brand sobre ink)",#A7E92F,#202124,10.99,3.0,Cumple,"Componente gráfico / estado",Real
+C-25,"Pin del mapa (ink sobre brand)",#202124,#A7E92F,10.99,3.0,Cumple,"Componente gráfico / estado",Real
+C-26,"Serie de gráfico "pendiente" (#B45309 sobre blanco)",#B45309,#FFFFFF,5.02,3.0,Cumple,"Componente gráfico / estado",Real
+C-27,"Serie de gráfico "confirmado" (#1D4ED8 sobre blanco)",#1D4ED8,#FFFFFF,6.70,3.0,Cumple,"Componente gráfico / estado",Real
+C-28,"Serie de gráfico "finalizado" (#4D7C0F sobre blanco)",#4D7C0F,#FFFFFF,4.99,3.0,Cumple,"Componente gráfico / estado",Real
+C-29,"Serie de gráfico "cancelado" (#DC2626 sobre blanco)",#DC2626,#FFFFFF,4.83,3.0,Cumple,"Componente gráfico / estado",Real
+C-30,"Botón primario deshabilitado (opacidad 50 % sobre blanco)",#909092,#D3F497,2.60,4.5,No aplica (excepción),"Texto normal (excepción WCAG 1.4.3)",Teórico/excepción
+C-31,"Icono decorativo brand-strong sobre blanco",#8FD11D,#FFFFFF,1.86,3.0,No aplica,"Icono decorativo (no requiere contraste)",No aplica

@@ -1,0 +1,40 @@
+%% Máquina de estados del flujo del pasajero
+%% Derivada de src/context/AppContext.tsx y src/routes/AppRoutes.tsx.
+%% Cada transición incluye el evento y la guarda implementada.
+stateDiagram-v2
+  direction LR
+
+  [*] --> idle
+
+  idle --> searching: publishRequest()<br/>origen y destino válidos<br/>tarifa ajustada a [5, 200] soles
+  searching --> offers: temporizador de búsqueda<br/>3 ofertas generadas
+  searching --> idle: cancelSearch()<br/>tripId presente
+
+  offers --> offers: rejectOffer()<br/>oferta pendiente
+  offers --> offers: requestMoreOffers()<br/>request presente
+  offers --> searching: updateFare()<br/>request y tripId presentes<br/>regenera ofertas
+  offers --> confirmed: acceptOffer()<br/>oferta pendiente y tripId<br/>(no exige status = offers)
+
+  state confirmed {
+    [*] --> arriving
+    arriving --> arrived: advanceStage()<br/>status = confirmed
+    arrived --> in_trip: advanceStage()<br/>status = confirmed
+    in_trip --> completed: advanceStage()<br/>status = confirmed
+  }
+
+  confirmed --> idle: cancelTrip()<br/>status = confirmed<br/>motivo obligatorio
+  confirmed --> idle: cancelTripByAdmin()<br/>estado pendiente o confirmado
+
+  completed --> completed: rateTrip()<br/>viaje existente
+  completed --> idle: finishFlow()
+
+  note right of offers
+    Estados de pantalla:
+    /app/buscando → /app/ofertas
+    Redirección si el flujo no corresponde.
+  end note
+
+  note right of completed
+    El tripId se conserva para
+    calificar y consultar el historial.
+  end note

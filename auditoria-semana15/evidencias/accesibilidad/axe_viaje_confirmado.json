@@ -1,0 +1,260 @@
+{
+  "url": "http://127.0.0.1:4173/app/viaje",
+  "testEngine": {
+    "name": "axe-core",
+    "version": "4.10.2"
+  },
+  "timestamp": "2026-12-10T14:31:34.267Z",
+  "violations": [
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "description": "Ensure touch targets have sufficient size and space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".leaflet-marker-icon.leaflet-zoom-hide.leaflet-interactive:nth-child(2)"
+          ],
+          "html": "<div class=\"leaflet-marker-icon leaflet-zoom-hide leaflet-interactive\" title=\"Destino: Aeropuerto Velasco Astete\" tabindex=\"0\" role=\"button\" style=\"margin-left: -17px; margin-top: -17px; width: 34px; height: 34px; transform: translate3d(585px, 266px, 0px); z-index: 266;\">",
+          "failureSummary": "Fix any of the following:\n  Target has insufficient size because it is partially obscured (smallest space is 34px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 13.2px instead of at least 24px."
+        }
+      ]
+    }
+  ],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": null,
+      "nodes": 15
+    },
+    {
+      "id": "aria-allowed-role",
+      "impact": null,
+      "nodes": 12
+    },
+    {
+      "id": "aria-command-name",
+      "impact": null,
+      "nodes": 3
+    },
+    {
+      "id": "aria-conditional-attr",
+      "impact": null,
+      "nodes": 15
+    },
+    {
+      "id": "aria-deprecated-role",
+      "impact": null,
+      "nodes": 12
+    },
+    {
+      "id": "aria-hidden-body",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "aria-hidden-focus",
+      "impact": null,
+      "nodes": 34
+    },
+    {
+      "id": "aria-progressbar-name",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": null,
+      "nodes": 15
+    },
+    {
+      "id": "aria-required-attr",
+      "impact": null,
+      "nodes": 12
+    },
+    {
+      "id": "aria-roles",
+      "impact": null,
+      "nodes": 12
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "impact": null,
+      "nodes": 15
+    },
+    {
+      "id": "aria-valid-attr",
+      "impact": null,
+      "nodes": 15
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "impact": null,
+      "nodes": 14
+    },
+    {
+      "id": "button-name",
+      "impact": null,
+      "nodes": 6
+    },
+    {
+      "id": "bypass",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "document-title",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "empty-heading",
+      "impact": null,
+      "nodes": 4
+    },
+    {
+      "id": "heading-order",
+      "impact": null,
+      "nodes": 4
+    },
+    {
+      "id": "html-has-lang",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "html-lang-valid",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "image-alt",
+      "impact": null,
+      "nodes": 8
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": null,
+      "nodes": 8
+    },
+    {
+      "id": "landmark-banner-is-top-level",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-contentinfo-is-top-level",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-main-is-top-level",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-no-duplicate-banner",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-no-duplicate-contentinfo",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-no-duplicate-main",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-unique",
+      "impact": null,
+      "nodes": 4
+    },
+    {
+      "id": "link-name",
+      "impact": null,
+      "nodes": 10
+    },
+    {
+      "id": "list",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "listitem",
+      "impact": null,
+      "nodes": 4
+    },
+    {
+      "id": "meta-viewport-large",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "meta-viewport",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "impact": null,
+      "nodes": 15
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "presentation-role-conflict",
+      "impact": null,
+      "nodes": 8
+    },
+    {
+      "id": "region",
+      "impact": null,
+      "nodes": 156
+    },
+    {
+      "id": "role-img-alt",
+      "impact": null,
+      "nodes": 3
+    },
+    {
+      "id": "skip-link",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "tabindex",
+      "impact": null,
+      "nodes": 4
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "nodes": 14
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": null,
+      "nodes": 0
+    }
+  ]
+}

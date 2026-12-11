@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-10T14:38:40.373Z",
+  "tool": "Script propio: análisis de imports estáticos con resolución de alias @/ y rutas relativas",
+  "nodes": 59,
+  "edges": 239,
+  "cycles": [],
+  "cycleCount": 0,
+  "topFanIn": [
+    {
+      "file": "src/utils/cn.ts",
+      "fanIn": 26,
+      "fanOut": 0
+    },
+    {
+      "file": "src/types/index.ts",
+      "fanIn": 20,
+      "fanOut": 0
+    },
+    {
+      "file": "src/components/ui/Badge.tsx",
+      "fanIn": 15,
+      "fanOut": 1
+    },
+    {
+      "file": "src/context/AppContext.tsx",
+      "fanIn": 14,
+      "fanOut": 11
+    },
+    {
+      "file": "src/components/ui/Button.tsx",
+      "fanIn": 13,
+      "fanOut": 1
+    },
+    {
+      "file": "src/utils/format.ts",
+      "fanIn": 13,
+      "fanOut": 0
+    },
+    {
+      "file": "src/components/ui/Card.tsx",
+      "fanIn": 10,
+      "fanOut": 1
+    },
+    {
+      "file": "src/components/ui/StatusBadges.tsx",
+      "fanIn": 8,
+      "fanOut": 2
+    },
+    {
+      "file": "src/components/ui/PageHeader.tsx",
+      "fanIn": 8,
+      "fanOut": 0
+    },
+    {
+      "file": "src/components/ui/Field.tsx",
+      "fanIn": 7,
+      "fanOut": 1
+    },
+    {
+      "file": "src/utils/trips.ts",
+      "fanIn": 6,
+      "fanOut": 2
+    },
+    {
+      "file": "src/components/passenger/RouteSummary.tsx",
+      "fanIn": 6,
+      "fanOut": 1
+    },
+    {
+      "file": "src/utils/fare.ts",
+      "fanIn": 6,
+      "fanOut": 0
+    },
+    {
+      "file": "src/components/ui/EmptyState.tsx",
+      "fanIn": 5,
+      "fanOut": 1
+    },
+    {
+      "file": "src/components/ui/Modal.tsx",
+      "fanIn": 5,
+      "fanOut": 1
+    }
+  ]
+}

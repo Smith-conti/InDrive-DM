@@ -1,0 +1,227 @@
+{
+  "url": "http://127.0.0.1:4173/admin/incidencias",
+  "testEngine": {
+    "name": "axe-core",
+    "version": "4.10.2"
+  },
+  "timestamp": "2026-12-10T14:31:26.455Z",
+  "violations": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": null,
+      "nodes": 5
+    },
+    {
+      "id": "aria-allowed-role",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "aria-conditional-attr",
+      "impact": null,
+      "nodes": 5
+    },
+    {
+      "id": "aria-deprecated-role",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "aria-hidden-body",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "aria-hidden-focus",
+      "impact": null,
+      "nodes": 30
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": null,
+      "nodes": 5
+    },
+    {
+      "id": "aria-required-attr",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "aria-roles",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "impact": null,
+      "nodes": 5
+    },
+    {
+      "id": "aria-valid-attr",
+      "impact": null,
+      "nodes": 5
+    },
+    {
+      "id": "button-name",
+      "impact": null,
+      "nodes": 7
+    },
+    {
+      "id": "bypass",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "color-contrast",
+      "impact": null,
+      "nodes": 82
+    },
+    {
+      "id": "document-title",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "duplicate-id-aria",
+      "impact": null,
+      "nodes": 3
+    },
+    {
+      "id": "empty-heading",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "empty-table-header",
+      "impact": null,
+      "nodes": 7
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "impact": null,
+      "nodes": 3
+    },
+    {
+      "id": "heading-order",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "html-has-lang",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "html-lang-valid",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "label-title-only",
+      "impact": null,
+      "nodes": 3
+    },
+    {
+      "id": "label",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-complementary-is-top-level",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-contentinfo-is-top-level",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-main-is-top-level",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-no-duplicate-contentinfo",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-no-duplicate-main",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "landmark-unique",
+      "impact": null,
+      "nodes": 4
+    },
+    {
+      "id": "link-name",
+      "impact": null,
+      "nodes": 8
+    },
+    {
+      "id": "meta-viewport-large",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "meta-viewport",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "impact": null,
+      "nodes": 16
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "region",
+      "impact": null,
+      "nodes": 169
+    },
+    {
+      "id": "select-name",
+      "impact": null,
+      "nodes": 2
+    },
+    {
+      "id": "skip-link",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "table-duplicate-name",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "target-size",
+      "impact": null,
+      "nodes": 18
+    },
+    {
+      "id": "td-headers-attr",
+      "impact": null,
+      "nodes": 1
+    },
+    {
+      "id": "th-has-data-cells",
+      "impact": null,
+      "nodes": 1
+    }
+  ],
+  "incomplete": []
+}

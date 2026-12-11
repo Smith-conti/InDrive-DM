@@ -1,0 +1,135 @@
+{
+  "detectionDate": "2026-12-07T21:58:27.729Z",
+  "total": {
+    "lines": 12042,
+    "tokens": 102611,
+    "sources": 95,
+    "clones": 8,
+    "duplicatedLines": 95,
+    "duplicatedTokens": 799,
+    "percentage": 0.79,
+    "percentageTokens": 0.78,
+    "newDuplicatedLines": 0,
+    "newClones": 0
+  },
+  "formats": {
+    "javascript": {
+      "total": {
+        "lines": 3580,
+        "tokens": 29892,
+        "sources": 37,
+        "clones": 0,
+        "duplicatedLines": 0,
+        "duplicatedTokens": 0,
+        "percentage": 0,
+        "percentageTokens": 0,
+        "newDuplicatedLines": 0,
+        "newClones": 0
+      },
+      "sources": 37
+    },
+    "tsx": {
+      "total": {
+        "lines": 6916,
+        "tokens": 59203,
+        "sources": 42,
+        "clones": 8,
+        "duplicatedLines": 95,
+        "duplicatedTokens": 799,
+        "percentage": 1.37,
+        "percentageTokens": 1.35,
+        "newDuplicatedLines": 0,
+        "newClones": 0
+      },
+      "sources": 42
+    },
+    "typescript": {
+      "total": {
+        "lines": 1385,
+        "tokens": 12601,
+        "sources": 15,
+        "clones": 0,
+        "duplicatedLines": 0,
+        "duplicatedTokens": 0,
+        "percentage": 0,
+        "percentageTokens": 0,
+        "newDuplicatedLines": 0,
+        "newClones": 0
+      },
+      "sources": 15
+    },
+    "css": {
+      "total": {
+        "lines": 161,
+        "tokens": 915,
+        "sources": 1,
+        "clones": 0,
+        "duplicatedLines": 0,
+        "duplicatedTokens": 0,
+        "percentage": 0,
+        "percentageTokens": 0,
+        "newDuplicatedLines": 0,
+        "newClones": 0
+      },
+      "sources": 1
+    }
+  },
+  "clones": [
+    {
+      "format": "tsx",
+      "lines": 15,
+      "tokens": 0,
+      "first": "src\\pages\\Admin\\TripsPage.tsx:326-340",
+      "second": "src\\pages\\Passenger\\HistoryPage.tsx:210-224"
+    },
+    {
+      "format": "tsx",
+      "lines": 21,
+      "tokens": 0,
+      "first": "src\\pages\\Admin\\OverviewPage.tsx:264-284",
+      "second": "src\\pages\\Admin\\OverviewPage.tsx:224-244"
+    },
+    {
+      "format": "tsx",
+      "lines": 11,
+      "tokens": 0,
+      "first": "src\\pages\\Admin\\OverviewPage.tsx:284-294",
+      "second": "src\\pages\\Admin\\OverviewPage.tsx:244-254"
+    },
+    {
+      "format": "tsx",
+      "lines": 6,
+      "tokens": 0,
+      "first": "src\\pages\\Admin\\OverviewPage.tsx:328-333",
+      "second": "src\\pages\\Admin\\TripsPage.tsx:201-205"
+    },
+    {
+      "format": "tsx",
+      "lines": 8,
+      "tokens": 0,
+      "first": "src\\pages\\Admin\\IncidentsPage.tsx:234-241",
+      "second": "src\\pages\\Admin\\TripsPage.tsx:194-201"
+    },
+    {
+      "format": "tsx",
+      "lines": 20,
+      "tokens": 0,
+      "first": "src\\pages\\Admin\\DriversPage.tsx:225-244",
+      "second": "src\\pages\\Passenger\\HistoryPage.tsx:188-207"
+    },
+    {
+      "format": "tsx",
+      "lines": 10,
+      "tokens": 0,
+      "first": "src\\context\\AppContext.tsx:707-716",
+      "second": "src\\context\\AppContext.tsx:513-523"
+    },
+    {
+      "format": "tsx",
+      "lines": 12,
+      "tokens": 0,
+      "first": "src\\context\\AppContext.tsx:713-724",
+      "second": "src\\context\\AppContext.tsx:566-577"
+    }
+  ]
+}

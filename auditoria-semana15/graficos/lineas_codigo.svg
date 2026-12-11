@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Distribución de líneas de código">
+  <rect width="1000" height="300" fill="#FFFFFF"/>
+  
+  <text x="32" y="38" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#202124">Distribución de líneas de código</text>
+  <text x="32" y="62" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5B616E">Producción: 8.362 líneas · Pruebas: 403 líneas</text>
+  <line x1="32" y1="76" x2="968" y2="76" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="32" y="94" width="12" height="12" rx="2" fill="#A7E92F"/>
+    <text x="50" y="104" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B616E">Código efectivo</text><rect x="222" y="94" width="12" height="12" rx="2" fill="#1D4ED8"/>
+    <text x="240" y="104" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B616E">Comentarios</text><rect x="412" y="94" width="12" height="12" rx="2" fill="#D1D5DB"/>
+    <text x="430" y="104" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B616E">Líneas en blanco</text>
+  <text x="158" y="149" text-anchor="end" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#202124">Producción</text>
+    <rect x="170" y="130" width="653.9866666666667" height="28" fill="#A7E92F">
+        <title>Código: 7644</title>
+      </rect>
+      <text x="496.99333333333334" y="149" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#202124">7644</text><rect x="823.9866666666667" y="130" width="7.614444444444444" height="28" fill="#1D4ED8">
+        <title>Comentarios: 89</title>
+      </rect>
+      <text x="827.7938888888889" y="149" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#202124"></text><rect x="831.6011111111111" y="130" width="53.81444444444445" height="28" fill="#D1D5DB">
+        <title>Blancas: 629</title>
+      </rect>
+      <text x="858.5083333333333" y="149" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#202124">629</text>
+    <text x="895.4155555555556" y="149" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#202124">8362 líneas</text><text x="158" y="195" text-anchor="end" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#202124">Pruebas</text>
+    <rect x="170" y="176" width="30.20111111111111" height="28" fill="#A7E92F">
+        <title>Código: 353</title>
+      </rect>
+      <text x="185.10055555555556" y="195" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#202124"></text><rect x="200.20111111111112" y="176" width="0.17111111111111113" height="28" fill="#1D4ED8">
+        <title>Comentarios: 2</title>
+      </rect>
+      <text x="200.28666666666666" y="195" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#202124"></text><rect x="200.37222222222223" y="176" width="4.1066666666666665" height="28" fill="#D1D5DB">
+        <title>Blancas: 48</title>
+      </rect>
+      <text x="202.42555555555558" y="195" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#202124"></text>
+    <text x="214.4788888888889" y="195" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#202124">403 líneas</text>
+  <text x="32" y="282" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B616E">Fuente: metricas_codigo.json (script con AST de TypeScript 5.6.3).</text>
+  <text x="968" y="282" text-anchor="end" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#8C909A">Auditoría S15 · InDrive-DM</text>
+</svg>

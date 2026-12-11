@@ -1,0 +1,1513 @@
+{
+  "statistics": {
+    "detectionDate": "2026-12-07T21:58:27.729Z",
+    "formats": {
+      "javascript": {
+        "sources": {
+          "src/pages/Passenger/TripPage.tsx": {
+            "lines": 309,
+            "tokens": 2494,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/SearchingPage.tsx": {
+            "lines": 74,
+            "tokens": 648,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/RequestPage.tsx": {
+            "lines": 294,
+            "tokens": 2221,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/OffersPage.tsx": {
+            "lines": 146,
+            "tokens": 1203,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/HistoryPage.tsx": {
+            "lines": 191,
+            "tokens": 1563,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/HelpPage.tsx": {
+            "lines": 167,
+            "tokens": 2046,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Home/HomePage.tsx": {
+            "lines": 250,
+            "tokens": 2046,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/TripsPage.tsx": {
+            "lines": 336,
+            "tokens": 2883,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/SettingsPage.tsx": {
+            "lines": 188,
+            "tokens": 1678,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/OverviewPage.tsx": {
+            "lines": 281,
+            "tokens": 2331,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/IncidentsPage.tsx": {
+            "lines": 336,
+            "tokens": 2639,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/DriversPage.tsx": {
+            "lines": 228,
+            "tokens": 1928,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/StatusBadges.tsx": {
+            "lines": 25,
+            "tokens": 322,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/StatCard.tsx": {
+            "lines": 0,
+            "tokens": 12,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Stars.tsx": {
+            "lines": 50,
+            "tokens": 424,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Spinner.tsx": {
+            "lines": 1,
+            "tokens": 27,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Modal.tsx": {
+            "lines": 27,
+            "tokens": 196,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Field.tsx": {
+            "lines": 80,
+            "tokens": 600,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/EmptyState.tsx": {
+            "lines": 3,
+            "tokens": 11,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/ConfirmDialog.tsx": {
+            "lines": 18,
+            "tokens": 106,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Card.tsx": {
+            "lines": 19,
+            "tokens": 107,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Button.tsx": {
+            "lines": 11,
+            "tokens": 59,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Badge.tsx": {
+            "lines": 4,
+            "tokens": 17,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Avatar.tsx": {
+            "lines": 5,
+            "tokens": 27,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/TripProgress.tsx": {
+            "lines": 25,
+            "tokens": 192,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/RouteSummary.tsx": {
+            "lines": 0,
+            "tokens": 8,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/OfferCard.tsx": {
+            "lines": 36,
+            "tokens": 370,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/MapView.tsx": {
+            "lines": 117,
+            "tokens": 800,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/FareStepper.tsx": {
+            "lines": 41,
+            "tokens": 338,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/CancelTripDialog.tsx": {
+            "lines": 14,
+            "tokens": 129,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/layout/PassengerLayout.tsx": {
+            "lines": 56,
+            "tokens": 434,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/layout/BrandMark.tsx": {
+            "lines": 3,
+            "tokens": 11,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/layout/AdminLayout.tsx": {
+            "lines": 149,
+            "tokens": 1201,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/admin/AdminRequestAlerts.tsx": {
+            "lines": 41,
+            "tokens": 278,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/routes/AppRoutes.tsx": {
+            "lines": 19,
+            "tokens": 303,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/context/ToastContext.tsx": {
+            "lines": 36,
+            "tokens": 237,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/context/AppContext.tsx": {
+            "lines": 0,
+            "tokens": 3,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 3580,
+          "tokens": 29892,
+          "sources": 37,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "tsx": {
+        "sources": {
+          "src/pages/Passenger/TripPage.tsx": {
+            "lines": 473,
+            "tokens": 4045,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/SearchingPage.tsx": {
+            "lines": 161,
+            "tokens": 1576,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/RequestPage.tsx": {
+            "lines": 381,
+            "tokens": 3136,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/OffersPage.tsx": {
+            "lines": 227,
+            "tokens": 1962,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/HistoryPage.tsx": {
+            "lines": 293,
+            "tokens": 2551,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 33,
+            "duplicatedTokens": 238,
+            "percentage": 11.26,
+            "percentageTokens": 9.33,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Passenger/HelpPage.tsx": {
+            "lines": 290,
+            "tokens": 2874,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Home/HomePage.tsx": {
+            "lines": 352,
+            "tokens": 2979,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/TripsPage.tsx": {
+            "lines": 445,
+            "tokens": 4061,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 26,
+            "duplicatedTokens": 236,
+            "percentage": 5.84,
+            "percentageTokens": 5.81,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/SettingsPage.tsx": {
+            "lines": 245,
+            "tokens": 2208,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/OverviewPage.tsx": {
+            "lines": 354,
+            "tokens": 2831,
+            "sources": 1,
+            "clones": 5,
+            "duplicatedLines": 65,
+            "duplicatedTokens": 567,
+            "percentage": 18.36,
+            "percentageTokens": 20.03,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/IncidentsPage.tsx": {
+            "lines": 463,
+            "tokens": 3895,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 7,
+            "duplicatedTokens": 66,
+            "percentage": 1.51,
+            "percentageTokens": 1.69,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/Admin/DriversPage.tsx": {
+            "lines": 315,
+            "tokens": 2819,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 19,
+            "duplicatedTokens": 151,
+            "percentage": 6.03,
+            "percentageTokens": 5.36,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/StatusBadges.tsx": {
+            "lines": 57,
+            "tokens": 586,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/StatCard.tsx": {
+            "lines": 35,
+            "tokens": 334,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Stars.tsx": {
+            "lines": 69,
+            "tokens": 553,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Spinner.tsx": {
+            "lines": 17,
+            "tokens": 155,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/PageHeader.tsx": {
+            "lines": 24,
+            "tokens": 208,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Modal.tsx": {
+            "lines": 139,
+            "tokens": 1122,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Field.tsx": {
+            "lines": 120,
+            "tokens": 814,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/EmptyState.tsx": {
+            "lines": 34,
+            "tokens": 245,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/ConfirmDialog.tsx": {
+            "lines": 54,
+            "tokens": 333,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Card.tsx": {
+            "lines": 34,
+            "tokens": 239,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Button.tsx": {
+            "lines": 62,
+            "tokens": 433,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Badge.tsx": {
+            "lines": 34,
+            "tokens": 236,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/Avatar.tsx": {
+            "lines": 38,
+            "tokens": 269,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/TripProgress.tsx": {
+            "lines": 68,
+            "tokens": 632,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/RouteSummary.tsx": {
+            "lines": 37,
+            "tokens": 312,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/OfferCard.tsx": {
+            "lines": 69,
+            "tokens": 655,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/MapView.tsx": {
+            "lines": 344,
+            "tokens": 2770,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/FareStepper.tsx": {
+            "lines": 95,
+            "tokens": 788,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/passenger/CancelTripDialog.tsx": {
+            "lines": 55,
+            "tokens": 442,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/layout/ScrollToTop.tsx": {
+            "lines": 11,
+            "tokens": 103,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/layout/PassengerLayout.tsx": {
+            "lines": 126,
+            "tokens": 1035,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/layout/BrandMark.tsx": {
+            "lines": 18,
+            "tokens": 214,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/layout/AdminLayout.tsx": {
+            "lines": 198,
+            "tokens": 1691,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/admin/AdminRequestAlerts.tsx": {
+            "lines": 130,
+            "tokens": 1002,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/routes/AppRoutes.tsx": {
+            "lines": 42,
+            "tokens": 542,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/pages/NotFoundPage.tsx": {
+            "lines": 32,
+            "tokens": 298,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/context/ToastContext.tsx": {
+            "lines": 121,
+            "tokens": 993,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/context/AppContext.tsx": {
+            "lines": 824,
+            "tokens": 7043,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 40,
+            "duplicatedTokens": 340,
+            "percentage": 4.85,
+            "percentageTokens": 4.83,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/main.tsx": {
+            "lines": 19,
+            "tokens": 140,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/App.tsx": {
+            "lines": 11,
+            "tokens": 79,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 6916,
+          "tokens": 59203,
+          "sources": 42,
+          "clones": 8,
+          "duplicatedLines": 95,
+          "duplicatedTokens": 799,
+          "percentage": 1.37,
+          "percentageTokens": 1.35,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "typescript": {
+        "sources": {
+          "src/utils/trips.ts": {
+            "lines": 160,
+            "tokens": 1672,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/offers.ts": {
+            "lines": 66,
+            "tokens": 566,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/notifications.ts": {
+            "lines": 16,
+            "tokens": 147,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/id.ts": {
+            "lines": 18,
+            "tokens": 275,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/geo.ts": {
+            "lines": 83,
+            "tokens": 1099,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/format.ts": {
+            "lines": 59,
+            "tokens": 486,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/flow.ts": {
+            "lines": 79,
+            "tokens": 725,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/fare.ts": {
+            "lines": 23,
+            "tokens": 261,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/types/index.ts": {
+            "lines": 147,
+            "tokens": 948,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/services/storage.ts": {
+            "lines": 134,
+            "tokens": 1322,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/services/routing.ts": {
+            "lines": 99,
+            "tokens": 888,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/data/seed.ts": {
+            "lines": 287,
+            "tokens": 2873,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/data/reasons.ts": {
+            "lines": 14,
+            "tokens": 63,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/data/locations.ts": {
+            "lines": 83,
+            "tokens": 544,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/data/drivers.ts": {
+            "lines": 117,
+            "tokens": 732,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 1385,
+          "tokens": 12601,
+          "sources": 15,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "css": {
+        "sources": {
+          "src/styles/index.css": {
+            "lines": 161,
+            "tokens": 915,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 161,
+          "tokens": 915,
+          "sources": 1,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 12042,
+      "tokens": 102611,
+      "sources": 95,
+      "clones": 8,
+      "duplicatedLines": 95,
+      "duplicatedTokens": 799,
+      "percentage": 0.79,
+      "percentageTokens": 0.78,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "tsx",
+      "lines": 15,
+      "fragment": ")}\n              </Badge>\n            </div>\n\n            <div className=\"rounded-xl border border-ink/10 bg-surface2 p-3\">\n              <RouteSummary\n                originName={selectedTrip.originName}\n                destinationName={selectedTrip.destinationName}\n                distanceKm={selectedTrip.distanceKm}\n              />\n            </div>\n\n            <dl className=\"grid gap-3 sm:grid-cols-2\">\n              <div>\n                <dt className=\"text-xs font-semibold uppercase tracking-wide text-muted\">Pasajero",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\pages\\Admin\\TripsPage.tsx",
+        "start": 326,
+        "end": 340,
+        "startLoc": {
+          "line": 326,
+          "column": 10,
+          "position": 3141
+        },
+        "endLoc": {
+          "line": 340,
+          "column": 9,
+          "position": 3228
+        }
+      },
+      "secondFile": {
+        "name": "src\\pages\\Passenger\\HistoryPage.tsx",
+        "start": 210,
+        "end": 224,
+        "startLoc": {
+          "line": 210,
+          "column": 5,
+          "position": 1881
+        },
+        "endLoc": {
+          "line": 224,
+          "column": 10,
+          "position": 1968
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 21,
+      "fragment": "\"\n          />\n          <div className=\"px-4 py-4\">\n            <div\n              className=\"relative h-52\"\n              role=\"img\"\n              aria-label={`Distribución de métodos de pago. ${paymentSummary}`}\n            >\n              <div aria-hidden=\"true\" className=\"h-full\">\n                <ResponsiveContainer width=\"100%\" height=\"100%\">\n                  <PieChart>\n                    <Pie\n                      data={paymentData}\n                      dataKey=\"value\"\n                      nameKey=\"label\"\n                      innerRadius={52}\n                      outerRadius={82}\n                      paddingAngle={2}\n                      strokeWidth={0}\n                    >\n                      {paymentData",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\pages\\Admin\\OverviewPage.tsx",
+        "start": 264,
+        "end": 284,
+        "startLoc": {
+          "line": 264,
+          "column": 42,
+          "position": 2069
+        },
+        "endLoc": {
+          "line": 284,
+          "column": 12,
+          "position": 2201
+        }
+      },
+      "secondFile": {
+        "name": "src\\pages\\Admin\\OverviewPage.tsx",
+        "start": 224,
+        "end": 244,
+        "startLoc": {
+          "line": 224,
+          "column": 30,
+          "position": 1769
+        },
+        "endLoc": {
+          "line": 244,
+          "column": 11,
+          "position": 1901
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 11,
+      "fragment": ".map((item) => (\n                        <Cell key={item.key} fill={item.color} />\n                      ))}\n                    </Pie>\n                    <Tooltip contentStyle={TOOLTIP_STYLE} />\n                  </PieChart>\n                </ResponsiveContainer>\n              </div>\n              <div className=\"pointer-events-none absolute inset-0 flex flex-col items-center justify-center\">\n                <span className=\"text-2xl font-bold text-ink\">{metrics.total}</span>\n                <span className=\"text-xs text-muted\">pagos",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\pages\\Admin\\OverviewPage.tsx",
+        "start": 284,
+        "end": 294,
+        "startLoc": {
+          "line": 284,
+          "column": 12,
+          "position": 2202
+        },
+        "endLoc": {
+          "line": 294,
+          "column": 6,
+          "position": 2312
+        }
+      },
+      "secondFile": {
+        "name": "src\\pages\\Admin\\OverviewPage.tsx",
+        "start": 244,
+        "end": 254,
+        "startLoc": {
+          "line": 244,
+          "column": 11,
+          "position": 1902
+        },
+        "endLoc": {
+          "line": 254,
+          "column": 7,
+          "position": 2012
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 6,
+      "fragment": ".map((trip) => (\n                <tr key={trip.id} className=\"border-b border-ink/5 last:border-0\">\n                  <td className=\"px-4 py-3 font-semibold text-ink\">{trip.code}</td>\n                  <td className=\"px-4 py-3 text-muted\">{trip.passengerName}</td>\n                  <td className=\"px-4 py-3 text-muted\">\n                    {trip.originName",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\pages\\Admin\\OverviewPage.tsx",
+        "start": 328,
+        "end": 333,
+        "startLoc": {
+          "line": 328,
+          "column": 7,
+          "position": 2552
+        },
+        "endLoc": {
+          "line": 333,
+          "column": 11,
+          "position": 2635
+        }
+      },
+      "secondFile": {
+        "name": "src\\pages\\Admin\\TripsPage.tsx",
+        "start": 201,
+        "end": 205,
+        "startLoc": {
+          "line": 201,
+          "column": 10,
+          "position": 1979
+        },
+        "endLoc": {
+          "line": 205,
+          "column": 11,
+          "position": 2060
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 8,
+      "fragment": "</th>\n                    <th className=\"px-4 py-3 font-semibold\">Estado</th>\n                    <th className=\"px-4 py-3 font-semibold\">Fecha</th>\n                    <th className=\"px-4 py-3 text-right font-semibold\">Acciones</th>\n                  </tr>\n                </thead>\n                <tbody>\n                  {filtered",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\pages\\Admin\\IncidentsPage.tsx",
+        "start": 234,
+        "end": 241,
+        "startLoc": {
+          "line": 234,
+          "column": 12,
+          "position": 2065
+        },
+        "endLoc": {
+          "line": 241,
+          "column": 9,
+          "position": 2131
+        }
+      },
+      "secondFile": {
+        "name": "src\\pages\\Admin\\TripsPage.tsx",
+        "start": 194,
+        "end": 201,
+        "startLoc": {
+          "line": 194,
+          "column": 5,
+          "position": 1912
+        },
+        "endLoc": {
+          "line": 201,
+          "column": 10,
+          "position": 1978
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 20,
+      "fragment": ")}\n        </div>\n      )}\n\n      <Modal\n        open={Boolean(selected)}\n        onClose={() => setSelectedId(null)}\n        title={selected?.name ?? 'Detalle del conductor'}\n        description={selected ? `${selected.vehicle} · ${selected.plate}` : undefined}\n        size=\"lg\"\n        footer={\n          <Button variant=\"outline\" onClick={() => setSelectedId(null)}>\n            Cerrar\n          </Button>\n        }\n      >\n        {selected && (\n          <div className=\"space-y-4\">\n            <div className=\"flex flex-wrap items-center gap-2\">\n              <Badge",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\pages\\Admin\\DriversPage.tsx",
+        "start": 225,
+        "end": 244,
+        "startLoc": {
+          "line": 225,
+          "column": 2,
+          "position": 1919
+        },
+        "endLoc": {
+          "line": 244,
+          "column": 6,
+          "position": 2070
+        }
+      },
+      "secondFile": {
+        "name": "src\\pages\\Passenger\\HistoryPage.tsx",
+        "start": 188,
+        "end": 207,
+        "startLoc": {
+          "line": 188,
+          "column": 2,
+          "position": 1666
+        },
+        "endLoc": {
+          "line": 207,
+          "column": 16,
+          "position": 1816
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 10,
+      "fragment": ": now,\n                updatedAt: now,\n              }\n            : item,\n        ),\n      )\n      if (trip.driverId) {\n        setDrivers((current) =>\n          current.map((driver) =>\n            driver.id === trip.driverId ? { ...driver, available: true }",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\context\\AppContext.tsx",
+        "start": 707,
+        "end": 716,
+        "startLoc": {
+          "line": 707,
+          "column": 12,
+          "position": 6302
+        },
+        "endLoc": {
+          "line": 716,
+          "column": 2,
+          "position": 6385
+        }
+      },
+      "secondFile": {
+        "name": "src\\context\\AppContext.tsx",
+        "start": 513,
+        "end": 523,
+        "startLoc": {
+          "line": 513,
+          "column": 12,
+          "position": 4558
+        },
+        "endLoc": {
+          "line": 523,
+          "column": 2,
+          "position": 4641
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 12,
+      "fragment": ".driverId) {\n        setDrivers((current) =>\n          current.map((driver) =>\n            driver.id === trip.driverId ? { ...driver, available: true } : driver,\n          ),\n        )\n      }\n\n      const incident = buildIncident(\n        incidents,\n        'cancelacion',\n        tripId",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src\\context\\AppContext.tsx",
+        "start": 713,
+        "end": 724,
+        "startLoc": {
+          "line": 713,
+          "column": 5,
+          "position": 6335
+        },
+        "endLoc": {
+          "line": 724,
+          "column": 7,
+          "position": 6422
+        }
+      },
+      "secondFile": {
+        "name": "src\\context\\AppContext.tsx",
+        "start": 566,
+        "end": 577,
+        "startLoc": {
+          "line": 566,
+          "column": 2,
+          "position": 5099
+        },
+        "endLoc": {
+          "line": 577,
+          "column": 5,
+          "position": 5186
+        }
+      }
+    }
+  ]
+}

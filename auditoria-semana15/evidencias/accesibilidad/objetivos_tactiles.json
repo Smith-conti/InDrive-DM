@@ -1,0 +1,196 @@
+[
+  {
+    "page": "solicitud",
+    "route": "/app",
+    "total": 24,
+    "below24": 3,
+    "below44": 11,
+    "examples": [
+      {
+        "tag": "A",
+        "text": "Saltar al contenido principal",
+        "width": 1,
+        "height": 1,
+        "tooSmall24": true,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "inDrive Demo HCI, volver al inicio",
+        "width": 36,
+        "height": 36,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "Solicitar",
+        "width": 40,
+        "height": 44,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "Historial",
+        "width": 40,
+        "height": 44,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "Ayuda",
+        "width": 40,
+        "height": 44,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "DIV",
+        "text": "A",
+        "width": 34,
+        "height": 34,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "DIV",
+        "text": "B",
+        "width": 34,
+        "height": 34,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "Zoom in",
+        "width": 36,
+        "height": 36,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "Zoom out",
+        "width": 36,
+        "height": 36,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "Leaflet",
+        "width": 41.9,
+        "height": 14,
+        "tooSmall24": true,
+        "tooSmall44": true
+      },
+      {
+        "tag": "A",
+        "text": "OpenStreetMap",
+        "width": 70,
+        "height": 14,
+        "tooSmall24": true,
+        "tooSmall44": true
+      }
+    ]
+  },
+  {
+    "page": "admin_viajes",
+    "route": "/admin/viajes",
+    "total": 17,
+    "below24": 1,
+    "below44": 11,
+    "examples": [
+      {
+        "tag": "A",
+        "text": "Saltar al contenido principal",
+        "width": 1,
+        "height": 1,
+        "tooSmall24": true,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Ver detalle",
+        "width": 309,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Anterior",
+        "width": 78.4,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Siguiente",
+        "width": 85.6,
+        "height": 40,
+        "tooSmall24": false,
+        "tooSmall44": true
+      }
+    ]
+  }
+]

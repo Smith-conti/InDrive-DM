@@ -1,0 +1,68 @@
+%% Diagrama de arquitectura de InDrive-DM
+%% Elaborado por inspección de src/ y del grafo de imports (59 nodos, 239 aristas, 0 ciclos).
+flowchart TB
+  subgraph Entrada["Entrada y enrutamiento"]
+    MAIN["main.tsx<br/>monta React 18"]
+    APP["App.tsx<br/>ToastProvider + AppProvider"]
+    ROUTES["routes/AppRoutes.tsx<br/>13 rutas / 15 declaraciones"]
+  end
+
+  subgraph Paginas["Capa de presentación · pages/"]
+    HOME["HomePage<br/>/"]
+    REQ["RequestPage<br/>/app"]
+    SEARCH["SearchingPage<br/>/app/buscando"]
+    OFFERS["OffersPage<br/>/app/ofertas"]
+    TRIP["TripPage<br/>/app/viaje"]
+    HIST["HistoryPage<br/>/app/historial"]
+    HELP["HelpPage<br/>/app/ayuda"]
+    ADMIN["Admin: Overview, Trips,<br/>Drivers, Incidents"]
+  end
+
+  subgraph Componentes["Componentes reutilizables · components/"]
+    UI["ui/ · 17 componentes<br/>Button, Card, Badge, Field, Modal…"]
+    PASS["passenger/ · MapView, FareStepper,<br/>OfferCard, TripProgress, Stars…"]
+    ADMC["admin/ · tablas, filtros,<br/>alertas de solicitudes"]
+    LAYOUT["layout/ · PassengerLayout,<br/>AdminLayout, ScrollToTop"]
+  end
+
+  subgraph Estado["Estado y dominio · context/"]
+    CTX["AppContext.tsx<br/>825 líneas · 17 callbacks · 11 efectos<br/>flujo, viajes, conductores,<br/>incidencias, ajustes y toasts"]
+  end
+
+  subgraph Servicios["Servicios y utilidades"]
+    STORAGE["services/storage.ts<br/>validación de esquema"]
+    ROUTING["services/routing.ts<br/>OSRM + caché de 60 rutas"]
+    UTILS["utils/ · fare, format, trips, cn"]
+    DATA["data/ · locations, seed, reasons"]
+    TYPES["types/index.ts<br/>41 interfaces · 14 alias"]
+  end
+
+  subgraph Persistencia["Persistencia local"]
+    LS[("localStorage<br/>trips · drivers · incidents · settings")]
+    SS[("sessionStorage<br/>flow")]
+  end
+
+  subgraph Externos["Servicios externos"]
+    OSM["OpenStreetMap<br/>teselas del mapa"]
+    OSRM["OSRM público<br/>router.project-osrm.org"]
+  end
+
+  MAIN --> APP --> ROUTES
+  ROUTES --> HOME & REQ & SEARCH & OFFERS & TRIP & HIST & HELP & ADMIN
+  Paginas --> LAYOUT
+  Paginas --> UI
+  Paginas --> PASS
+  ADMIN --> ADMC
+  Paginas --> CTX
+  PASS --> CTX
+  CTX --> STORAGE
+  CTX --> UTILS
+  CTX --> DATA
+  CTX --> TYPES
+  PASS --> ROUTING
+  PASS --> TYPES
+  UI --> UTILS
+  STORAGE --> LS
+  CTX --> SS
+  ROUTING --> OSRM
+  PASS --> OSM

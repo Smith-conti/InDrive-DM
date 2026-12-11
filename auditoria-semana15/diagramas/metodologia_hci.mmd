@@ -1,0 +1,48 @@
+%% Metodología HCI aplicada en la auditoría de la semana 15
+%% Combina inspección estática, pruebas automatizadas y medición de atributos.
+flowchart TB
+  subgraph Fase1["1. Planificación"]
+    A1["Lectura de Auditoria.md<br/>26 secciones y entregables"]
+    A2["Línea base del repositorio<br/>commit d705880 · rama main"]
+    A3["Definición de 10 heurísticas,<br/>13 atributos AU y 13 AD"]
+  end
+
+  subgraph Fase2["2. Instrumentación"]
+    B1["Instalación reproducible<br/>npm ci · 285 paquetes"]
+    B2["Typecheck, test y build<br/>TypeScript · Vitest · Vite"]
+    B3["Herramientas de medición<br/>Playwright, axe, Lighthouse, jscpd"]
+  end
+
+  subgraph Fase3["3. Recolección de evidencia"]
+    C1["Inspección estática<br/>59 archivos · AST · imports · jscpd"]
+    C2["Pruebas funcionales<br/>25 casos CP-01…CP-25"]
+    C3["Accesibilidad<br/>13 estados axe · 29 contrastes · 41 objetivos"]
+    C4["Responsive y rendimiento<br/>25 combinaciones · 6 ejecuciones Lighthouse"]
+  end
+
+  subgraph Fase4["4. Análisis"]
+    D1["Evaluación heurística<br/>20 criterios · severidad Nielsen"]
+    D2["Atributos de diseño<br/>usabilidad y estructura"]
+    D3["Trazabilidad<br/>heurística → atributo → métrica → regla → caso → hallazgo"]
+    D4["Análisis formal<br/>estados, transiciones, guardas e invariantes"]
+  end
+
+  subgraph Fase5["5. Entrega"]
+    E1["17 hallazgos priorizados<br/>P1, P2, P3"]
+    E2["Informe de 26 secciones<br/>resumen ejecutivo y limitaciones"]
+    E3["Evidencias y gráficos<br/>capturas, logs, JSON, CSV, SVG"]
+    E4["Paquete ZIP<br/>auditoria-semana15/ completo"]
+  end
+
+  A1 --> A2 --> A3 --> B1 --> B2 --> B3
+  B3 --> C1 & C2 & C3 & C4
+  C1 --> D1
+  C2 --> D1
+  C3 --> D2
+  C4 --> D2
+  D1 --> D3
+  D2 --> D3
+  D3 --> D4 --> E1 --> E2 --> E3 --> E4
+
+  classDef fase fill:#F1F3F5,stroke:#202124,stroke-width:1px,color:#202124;
+  class A1,A2,A3,B1,B2,B3,C1,C2,C3,C4,D1,D2,D3,D4,E1,E2,E3,E4 fase;

@@ -1,0 +1,349 @@
+{
+  "generatedAt": "2026-12-10T14:31:50.787Z",
+  "axe": {
+    "engine": "",
+    "pages": [
+      {
+        "page": "inicio",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "solicitud",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "historial",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "ayuda",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "admin_resumen",
+        "violations": 1,
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "rules": [
+          {
+            "id": "aria-hidden-focus",
+            "impact": "serious",
+            "nodes": 2
+          }
+        ]
+      },
+      {
+        "page": "admin_viajes",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "admin_conductores",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "admin_incidencias",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "admin_configuracion",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "buscando",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      },
+      {
+        "page": "ofertas",
+        "violations": 2,
+        "critical": 1,
+        "serious": 0,
+        "moderate": 1,
+        "minor": 0,
+        "rules": [
+          {
+            "id": "heading-order",
+            "impact": "moderate",
+            "nodes": 1
+          },
+          {
+            "id": "label",
+            "impact": "critical",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "page": "viaje_confirmado",
+        "violations": 1,
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "rules": [
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "page": "viaje_completado",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "rules": []
+      }
+    ],
+    "totalViolations": 4
+  },
+  "responsive": {
+    "combinations": 25,
+    "overflows": 0
+  },
+  "touch": [
+    {
+      "page": "solicitud",
+      "route": "/app",
+      "total": 24,
+      "below24": 3,
+      "below44": 11,
+      "examples": [
+        {
+          "tag": "A",
+          "text": "Saltar al contenido principal",
+          "width": 1,
+          "height": 1,
+          "tooSmall24": true,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "inDrive Demo HCI, volver al inicio",
+          "width": 36,
+          "height": 36,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "Solicitar",
+          "width": 40,
+          "height": 44,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "Historial",
+          "width": 40,
+          "height": 44,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "Ayuda",
+          "width": 40,
+          "height": 44,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "DIV",
+          "text": "A",
+          "width": 34,
+          "height": 34,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "DIV",
+          "text": "B",
+          "width": 34,
+          "height": 34,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "Zoom in",
+          "width": 36,
+          "height": 36,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "Zoom out",
+          "width": 36,
+          "height": 36,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "Leaflet",
+          "width": 41.9,
+          "height": 14,
+          "tooSmall24": true,
+          "tooSmall44": true
+        },
+        {
+          "tag": "A",
+          "text": "OpenStreetMap",
+          "width": 70,
+          "height": 14,
+          "tooSmall24": true,
+          "tooSmall44": true
+        }
+      ]
+    },
+    {
+      "page": "admin_viajes",
+      "route": "/admin/viajes",
+      "total": 17,
+      "below24": 1,
+      "below44": 11,
+      "examples": [
+        {
+          "tag": "A",
+          "text": "Saltar al contenido principal",
+          "width": 1,
+          "height": 1,
+          "tooSmall24": true,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Ver detalle",
+          "width": 309,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Anterior",
+          "width": 78.4,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Siguiente",
+          "width": 85.6,
+          "height": 40,
+          "tooSmall24": false,
+          "tooSmall44": true
+        }
+      ]
+    }
+  ]
+}

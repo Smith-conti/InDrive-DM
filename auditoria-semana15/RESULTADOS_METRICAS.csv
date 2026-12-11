@@ -1,0 +1,76 @@
+Codigo,Categoria,Metrica,Valor,Unidad,Herramienta,Evidencia,Interpretacion
+M-01,Estructura,Archivos fuente de producción,59,archivos,metrics.mjs (TypeScript AST),evidencias/logs/metricas_codigo.json,"Excluye pruebas, node_modules y dist."
+M-02,Estructura,Archivos de prueba,6,archivos,metrics.mjs,evidencias/logs/metricas_codigo.json,Solo utilidades.
+M-03,Estructura,Líneas totales de producción,8362,líneas,metrics.mjs,evidencias/logs/metricas_codigo.json,Incluye blancas y comentarios.
+M-04,Estructura,Líneas efectivas de producción,7644,líneas,metrics.mjs,evidencias/logs/metricas_codigo.json,"Líneas no blancas y no exclusivamente de comentario; la partición suma el total."
+M-05,Estructura,Líneas de comentario de producción,89,líneas,metrics.mjs,evidencias/logs/metricas_codigo.json,Solo comentarios sin código en la línea.
+M-06,Estructura,Líneas en blanco de producción,629,líneas,metrics.mjs,evidencias/logs/metricas_codigo.json,
+M-07,Estructura,Líneas totales de pruebas,403,líneas,metrics.mjs,evidencias/logs/metricas_codigo.json,
+M-08,Estructura,Líneas efectivas de pruebas,353,líneas,metrics.mjs,evidencias/logs/metricas_codigo.json,
+M-09,Estructura,Componentes React,53,componentes,metrics.mjs,evidencias/logs/metricas_codigo.json,Funciones con JSX en archivos .tsx.
+M-10,Estructura,Funciones de producción,508,funciones,metrics.mjs,evidencias/logs/metricas_codigo.json,Incluye funciones anónimas.
+M-11,Estructura,Interfaces declaradas,41,interfaces,metrics.mjs,evidencias/logs/metricas_codigo.json,
+M-12,Estructura,Alias de tipo,14,tipos,metrics.mjs,evidencias/logs/metricas_codigo.json,
+M-13,Estructura,Módulos funcionales,11,módulos,Inspección de src/,evidencias/logs/metricas_codigo.json,"context, pages, components, services, utils, data, types, routes."
+M-14,Estructura,Rutas declaradas,13,rutas,Inspección de AppRoutes,src/routes/AppRoutes.tsx,"Incluye ruta raíz, pasajero, administración y 404."
+M-15,Dependencias,Dependencias de producción,7,paquetes,package.json,package.json,"React, Router, Leaflet, Recharts, Lucide."
+M-16,Dependencias,Dependencias de desarrollo,14,paquetes,package.json,package.json,"Vite, TypeScript, Vitest, Testing Library, Tailwind."
+M-17,Complejidad,Complejidad ciclomática promedio,2.1,índice,metrics.mjs,evidencias/logs/metricas_codigo.json,Fórmula documentada en el JSON.
+M-18,Complejidad,Complejidad ciclomática máxima,38,índice,metrics.mjs,evidencias/logs/metricas_codigo.json,TripPage.tsx:39.
+M-19,Complejidad,Funciones con complejidad > 10,11,funciones,metrics.mjs,evidencias/logs/metricas_codigo.json,
+M-20,Complejidad,Funciones con complejidad > 15,6,funciones,metrics.mjs,evidencias/logs/metricas_codigo.json,
+M-21,Duplicación,Duplicación de líneas,0.79,%,jscpd 4.0.5,evidencias/logs/jscpd/resumen.json,95 líneas duplicadas de 12.042.
+M-22,Duplicación,Duplicación de tokens,0.78,%,jscpd 4.0.5,evidencias/logs/jscpd/resumen.json,799 tokens duplicados de 102.611.
+M-23,Duplicación,Clones detectados,8,clones,jscpd 4.0.5,evidencias/logs/jscpd/resumen.json,Todos en TSX.
+M-24,Cobertura,Cobertura de líneas,6.93,%,Vitest 2.1.9 + @vitest/coverage-v8,evidencias/cobertura/coverage-summary.json,438/6313 líneas.
+M-25,Cobertura,Cobertura de sentencias,6.93,%,Vitest coverage,evidencias/cobertura/coverage-summary.json,438/6313.
+M-26,Cobertura,Cobertura de funciones,35.29,%,Vitest coverage,evidencias/cobertura/coverage-summary.json,30/85.
+M-27,Cobertura,Cobertura de ramas,61.48,%,Vitest coverage,evidencias/cobertura/coverage-summary.json,91/148.
+M-28,Pruebas existentes,Pruebas aprobadas,37,pruebas,Vitest 2.1.9,evidencias/logs/03-test.log,"6 archivos, 0 fallos."
+M-29,Pruebas existentes,Pruebas fallidas,0,pruebas,Vitest 2.1.9,evidencias/logs/03-test.log,
+M-30,Pruebas existentes,Duración de la suite,2.5,segundos,Vitest 2.1.9,evidencias/logs/03-test.log,Medición local.
+M-31,Build,Módulos transformados,2278,módulos,Vite 5.4.21,evidencias/logs/04-build.log,
+M-32,Build,Bundle total sin comprimir,966.02,kB,Vite 5.4.21,evidencias/logs/04-build.log,"Suma de JS, CSS y HTML."
+M-33,Build,Bundle total gzip,269.63,kB,Vite 5.4.21,evidencias/logs/04-build.log,Suma de tamaños gzip reportados.
+M-34,Build,Chunk chart-vendor,413.55,kB,Vite 5.4.21,evidencias/logs/04-build.log,"111,66 kB gzip."
+M-35,Acoplamiento,Ciclos de imports,0,ciclos,import-graph.mjs,evidencias/logs/import_graph.json,59 nodos y 239 aristas.
+M-36,Acoplamiento,Fan-in de AppContext,14,importaciones,import-graph.mjs,evidencias/logs/import_graph.json,Archivo más acoplado del dominio.
+M-37,Acoplamiento,Fan-out de AppContext,11,importaciones,import-graph.mjs,evidencias/logs/import_graph.json,
+M-38,Accesibilidad,Estados evaluados con axe,13,estados,axe-core 4.10.2,evidencias/accesibilidad/resumen_axe.json,"Incluye pasajero, administración y estados del flujo."
+M-39,Accesibilidad,Estados sin violaciones,10,estados,axe-core 4.10.2,evidencias/accesibilidad/resumen_axe.json,10/13.
+M-40,Accesibilidad,Violaciones axe,4,violaciones,axe-core 4.10.2,evidencias/accesibilidad/resumen_axe.json,"label (1), aria-hidden-focus (1 regla, 2 nodos), heading-order (1), target-size (1)."
+M-41,Accesibilidad,Pares de contraste reales,29,pares,contrast.mjs (WCAG 2.x),evidencias/logs/contraste.csv,30 y 31 son teóricos/excepción.
+M-42,Accesibilidad,Pares de contraste conformes,26,pares,contrast.mjs,evidencias/logs/contraste.csv,89.7 %.
+M-43,Accesibilidad,Objetivos táctiles evaluados,41,elementos,Playwright 1.65.2,evidencias/accesibilidad/objetivos_tactiles.json,Dos pantallas a 375 px.
+M-44,Accesibilidad,Objetivos < 24 px,4,elementos,Playwright 1.65.2,evidencias/accesibilidad/objetivos_tactiles.json,Incluye enlaces de atribución y skip link de 1 px.
+M-45,Accesibilidad,Objetivos < 44 px,22,elementos,Playwright 1.65.2,evidencias/accesibilidad/objetivos_tactiles.json,"Umbral AAA 2.5.5, no exigido por AA."
+M-46,Responsivo,Combinaciones ruta-resolución,25,combinaciones,Playwright 1.65.2,evidencias/logs/responsive.json,5 rutas × 5 resoluciones.
+M-47,Responsivo,Combinaciones sin desbordamiento,25,combinaciones,Playwright 1.65.2,evidencias/logs/responsive.json,Criterio: scrollWidth ≤ innerWidth + 1 px.
+M-48,Pruebas funcionales,Casos ejecutados,25,casos,Playwright 1.65.2,evidencias/logs/resultados_funcionales.json,CP-01 a CP-25.
+M-49,Pruebas funcionales,Casos aprobados,22,casos,Playwright 1.65.2,evidencias/logs/resultados_funcionales.json,88 %.
+M-50,Pruebas funcionales,Casos fallidos,3,casos,Playwright 1.65.2,evidencias/logs/resultados_funcionales.json,"CP-05, CP-06 y CP-07."
+M-51,Pruebas funcionales,Casos bloqueados,0,casos,Playwright 1.65.2,evidencias/logs/resultados_funcionales.json,
+M-52,Pruebas funcionales,Duración total de los 25 casos,27515,ms,Playwright 1.65.2,evidencias/logs/resultados_funcionales.json,"Tiempo de automatización, no de usuario."
+M-53,Lighthouse,Performance móvil (mediana),96,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,3 ejecuciones.
+M-54,Lighthouse,Accessibility móvil (mediana),96,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-55,Lighthouse,Best Practices móvil (mediana),96,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-56,Lighthouse,SEO móvil (mediana),92,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,robots.txt inválido.
+M-57,Lighthouse,Performance escritorio (mediana),100,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-58,Lighthouse,Accessibility escritorio (mediana),100,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-59,Lighthouse,Best Practices escritorio (mediana),100,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-60,Lighthouse,SEO escritorio (mediana),92,puntos,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-61,Lighthouse,FCP móvil (mediana),1114,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-62,Lighthouse,LCP móvil (mediana),2756,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-63,Lighthouse,TBT móvil (mediana),37,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-64,Lighthouse,CLS móvil (mediana),0,índice,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-65,Lighthouse,Speed Index móvil (mediana),1271,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-66,Lighthouse,TTI móvil (mediana),2766,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-67,Lighthouse,FCP escritorio (mediana),308,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-68,Lighthouse,LCP escritorio (mediana),792,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-69,Lighthouse,TBT escritorio (mediana),0,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-70,Lighthouse,CLS escritorio (mediana),0,índice,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-71,Lighthouse,Speed Index escritorio (mediana),319,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-72,Lighthouse,TTI escritorio (mediana),804,ms,Lighthouse 13.7.0,evidencias/lighthouse/resumen_lighthouse.json,
+M-73,Usabilidad,Tasa de éxito funcional,88,%,Cálculo propio,evidencias/logs/resultados_funcionales.json,Meta académica 95 %.
+M-74,Usabilidad,Tasa de errores funcional,12,%,Cálculo propio,evidencias/logs/resultados_funcionales.json,Meta 5 %.
+M-75,Usabilidad,Estados axe limpios,76.9,%,Cálculo propio,evidencias/accesibilidad/resumen_axe.json,

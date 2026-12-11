@@ -1,0 +1,320 @@
+{
+  "runs": [
+    {
+      "file": "auditoria-semana15/evidencias/lighthouse/lighthouse_movil_run1.json",
+      "lighthouseVersion": "13.7.0",
+      "requestedUrl": "http://127.0.0.1:4173/app",
+      "finalUrl": "http://127.0.0.1:4173/app",
+      "fetchTime": "2026-12-10T14:33:49.026Z",
+      "scores": {
+        "performance": 0.96,
+        "accessibility": 0.96,
+        "bestPractices": 0.96,
+        "seo": 0.92
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 1108,
+        "largestContentfulPaintMs": 2756,
+        "totalBlockingTimeMs": 37,
+        "cumulativeLayoutShift": 0,
+        "speedIndexMs": 1271,
+        "timeToInteractiveMs": 2766,
+        "totalByteWeight": 441745
+      },
+      "diagnostics": {
+        "mainThreadWorkMs": 403,
+        "bootupTimeMs": 136,
+        "unusedJsBytes": 150191,
+        "renderBlockingMs": 0
+      },
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "score": 0.99,
+          "title": "First Contentful Paint"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "score": 0.84,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "id": "max-potential-fid",
+          "score": 0.98,
+          "title": "Max Potential First Input Delay"
+        },
+        {
+          "id": "interactive",
+          "score": 0.97,
+          "title": "Time to Interactive"
+        },
+        {
+          "id": "image-size-responsive",
+          "score": 0,
+          "title": "Serves images with low resolution"
+        },
+        {
+          "id": "link-name",
+          "score": 0,
+          "title": "Links do not have a discernible name"
+        },
+        {
+          "id": "unminified-javascript",
+          "score": 0.5,
+          "title": "Minify JavaScript"
+        },
+        {
+          "id": "unused-javascript",
+          "score": 0,
+          "title": "Reduce unused JavaScript"
+        },
+        {
+          "id": "robots-txt",
+          "score": 0,
+          "title": "robots.txt is not valid"
+        },
+        {
+          "id": "cache-insight",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "id": "image-delivery-insight",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "score": 0,
+          "title": "Render-blocking requests"
+        }
+      ]
+    },
+    {
+      "file": "auditoria-semana15/evidencias/lighthouse/lighthouse_movil_run2.json",
+      "lighthouseVersion": "13.7.0",
+      "requestedUrl": "http://127.0.0.1:4173/app",
+      "finalUrl": "http://127.0.0.1:4173/app",
+      "fetchTime": "2026-12-10T14:34:00.604Z",
+      "scores": {
+        "performance": 0.95,
+        "accessibility": 0.96,
+        "bestPractices": 0.96,
+        "seo": 0.92
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 1114,
+        "largestContentfulPaintMs": 2839,
+        "totalBlockingTimeMs": 35,
+        "cumulativeLayoutShift": 0,
+        "speedIndexMs": 1281,
+        "timeToInteractiveMs": 2857,
+        "totalByteWeight": 441751
+      },
+      "diagnostics": {
+        "mainThreadWorkMs": 504,
+        "bootupTimeMs": 133,
+        "unusedJsBytes": 150191,
+        "renderBlockingMs": 0
+      },
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "score": 0.99,
+          "title": "First Contentful Paint"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "score": 0.82,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "id": "max-potential-fid",
+          "score": 0.98,
+          "title": "Max Potential First Input Delay"
+        },
+        {
+          "id": "interactive",
+          "score": 0.96,
+          "title": "Time to Interactive"
+        },
+        {
+          "id": "image-size-responsive",
+          "score": 0,
+          "title": "Serves images with low resolution"
+        },
+        {
+          "id": "link-name",
+          "score": 0,
+          "title": "Links do not have a discernible name"
+        },
+        {
+          "id": "unminified-javascript",
+          "score": 0.5,
+          "title": "Minify JavaScript"
+        },
+        {
+          "id": "unused-javascript",
+          "score": 0,
+          "title": "Reduce unused JavaScript"
+        },
+        {
+          "id": "robots-txt",
+          "score": 0,
+          "title": "robots.txt is not valid"
+        },
+        {
+          "id": "cache-insight",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "id": "image-delivery-insight",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "score": 0,
+          "title": "Render-blocking requests"
+        }
+      ]
+    },
+    {
+      "file": "auditoria-semana15/evidencias/lighthouse/lighthouse_movil_run3.json",
+      "lighthouseVersion": "13.7.0",
+      "requestedUrl": "http://127.0.0.1:4173/app",
+      "finalUrl": "http://127.0.0.1:4173/app",
+      "fetchTime": "2026-12-10T14:34:12.321Z",
+      "scores": {
+        "performance": 0.96,
+        "accessibility": 0.96,
+        "bestPractices": 0.96,
+        "seo": 0.92
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 1119,
+        "largestContentfulPaintMs": 2693,
+        "totalBlockingTimeMs": 39,
+        "cumulativeLayoutShift": 0,
+        "speedIndexMs": 1217,
+        "timeToInteractiveMs": 2696,
+        "totalByteWeight": 441397
+      },
+      "diagnostics": {
+        "mainThreadWorkMs": 388,
+        "bootupTimeMs": 139,
+        "unusedJsBytes": 150191,
+        "renderBlockingMs": 0
+      },
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "score": 0.99,
+          "title": "First Contentful Paint"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "score": 0.85,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "id": "max-potential-fid",
+          "score": 0.98,
+          "title": "Max Potential First Input Delay"
+        },
+        {
+          "id": "interactive",
+          "score": 0.97,
+          "title": "Time to Interactive"
+        },
+        {
+          "id": "image-size-responsive",
+          "score": 0,
+          "title": "Serves images with low resolution"
+        },
+        {
+          "id": "link-name",
+          "score": 0,
+          "title": "Links do not have a discernible name"
+        },
+        {
+          "id": "unminified-javascript",
+          "score": 0.5,
+          "title": "Minify JavaScript"
+        },
+        {
+          "id": "unused-javascript",
+          "score": 0,
+          "title": "Reduce unused JavaScript"
+        },
+        {
+          "id": "robots-txt",
+          "score": 0,
+          "title": "robots.txt is not valid"
+        },
+        {
+          "id": "cache-insight",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "id": "image-delivery-insight",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "score": 0,
+          "title": "Render-blocking requests"
+        }
+      ]
+    }
+  ],
+  "median": {
+    "scores": {
+      "performance": 0.96,
+      "accessibility": 0.96,
+      "bestPractices": 0.96,
+      "seo": 0.92
+    },
+    "metrics": {
+      "firstContentfulPaintMs": 1114,
+      "largestContentfulPaintMs": 2756,
+      "totalBlockingTimeMs": 37,
+      "cumulativeLayoutShift": 0,
+      "speedIndexMs": 1271,
+      "timeToInteractiveMs": 2766
+    }
+  }
+}

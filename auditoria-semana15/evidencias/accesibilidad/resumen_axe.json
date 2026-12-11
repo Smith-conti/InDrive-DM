@@ -1,0 +1,186 @@
+{
+  "generatedAt": "2026-12-10T14:31:16.450Z",
+  "base": "http://127.0.0.1:4173",
+  "engine": "",
+  "pages": [
+    {
+      "page": "inicio",
+      "url": "http://127.0.0.1:4173/",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 7,
+      "passes": 30
+    },
+    {
+      "page": "solicitud",
+      "url": "http://127.0.0.1:4173/app",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 5,
+      "passes": 45
+    },
+    {
+      "page": "historial",
+      "url": "http://127.0.0.1:4173/app/historial",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 35
+    },
+    {
+      "page": "ayuda",
+      "url": "http://127.0.0.1:4173/app/ayuda",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 34
+    },
+    {
+      "page": "admin_resumen",
+      "url": "http://127.0.0.1:4173/admin",
+      "violations": 1,
+      "critical": 0,
+      "serious": 1,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [
+        {
+          "id": "aria-hidden-focus",
+          "impact": "serious",
+          "nodes": 2
+        }
+      ],
+      "incomplete": 16,
+      "passes": 40
+    },
+    {
+      "page": "admin_viajes",
+      "url": "http://127.0.0.1:4173/admin/viajes",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 43
+    },
+    {
+      "page": "admin_conductores",
+      "url": "http://127.0.0.1:4173/admin/conductores",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 39
+    },
+    {
+      "page": "admin_incidencias",
+      "url": "http://127.0.0.1:4173/admin/incidencias",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 43
+    },
+    {
+      "page": "admin_configuracion",
+      "url": "http://127.0.0.1:4173/admin/configuracion",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 34
+    },
+    {
+      "page": "buscando",
+      "url": "http://127.0.0.1:4173/app/buscando",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 41
+    },
+    {
+      "page": "ofertas",
+      "url": "http://127.0.0.1:4173/app/ofertas",
+      "violations": 2,
+      "critical": 1,
+      "serious": 0,
+      "moderate": 1,
+      "minor": 0,
+      "rules": [
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "impact": "critical",
+          "nodes": 1
+        }
+      ],
+      "incomplete": 0,
+      "passes": 44
+    },
+    {
+      "page": "viaje_confirmado",
+      "url": "http://127.0.0.1:4173/app/viaje",
+      "violations": 1,
+      "critical": 0,
+      "serious": 1,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "nodes": 1
+        }
+      ],
+      "incomplete": 0,
+      "passes": 44
+    },
+    {
+      "page": "viaje_completado",
+      "url": "http://127.0.0.1:4173/app/viaje",
+      "violations": 0,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0,
+      "rules": [],
+      "incomplete": 0,
+      "passes": 45
+    }
+  ]
+}

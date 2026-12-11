@@ -1,0 +1,260 @@
+{
+  "runs": [
+    {
+      "file": "auditoria-semana15/evidencias/lighthouse/lighthouse_escritorio_run1.json",
+      "lighthouseVersion": "13.7.0",
+      "requestedUrl": "http://127.0.0.1:4173/app",
+      "finalUrl": "http://127.0.0.1:4173/app",
+      "fetchTime": "2026-12-10T14:34:23.809Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "bestPractices": 1,
+        "seo": 0.92
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 308,
+        "largestContentfulPaintMs": 792,
+        "totalBlockingTimeMs": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndexMs": 319,
+        "timeToInteractiveMs": 804,
+        "totalByteWeight": 496477
+      },
+      "diagnostics": {
+        "mainThreadWorkMs": 114,
+        "bootupTimeMs": 0,
+        "unusedJsBytes": 150178,
+        "renderBlockingMs": 0
+      },
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "score": 0.98,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "score": 0,
+          "title": "Elements with visible text labels do not have matching accessible names."
+        },
+        {
+          "id": "unminified-javascript",
+          "score": 0.5,
+          "title": "Minify JavaScript"
+        },
+        {
+          "id": "unused-javascript",
+          "score": 0,
+          "title": "Reduce unused JavaScript"
+        },
+        {
+          "id": "robots-txt",
+          "score": 0,
+          "title": "robots.txt is not valid"
+        },
+        {
+          "id": "cache-insight",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "id": "image-delivery-insight",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "score": 0.5,
+          "title": "Render-blocking requests"
+        }
+      ]
+    },
+    {
+      "file": "auditoria-semana15/evidencias/lighthouse/lighthouse_escritorio_run2.json",
+      "lighthouseVersion": "13.7.0",
+      "requestedUrl": "http://127.0.0.1:4173/app",
+      "finalUrl": "http://127.0.0.1:4173/app",
+      "fetchTime": "2026-12-10T14:34:35.384Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "bestPractices": 1,
+        "seo": 0.92
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 308,
+        "largestContentfulPaintMs": 781,
+        "totalBlockingTimeMs": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndexMs": 314,
+        "timeToInteractiveMs": 788,
+        "totalByteWeight": 496315
+      },
+      "diagnostics": {
+        "mainThreadWorkMs": 108,
+        "bootupTimeMs": 0,
+        "unusedJsBytes": 150178,
+        "renderBlockingMs": 0
+      },
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "score": 0.98,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "score": 0,
+          "title": "Elements with visible text labels do not have matching accessible names."
+        },
+        {
+          "id": "unminified-javascript",
+          "score": 0.5,
+          "title": "Minify JavaScript"
+        },
+        {
+          "id": "unused-javascript",
+          "score": 0,
+          "title": "Reduce unused JavaScript"
+        },
+        {
+          "id": "robots-txt",
+          "score": 0,
+          "title": "robots.txt is not valid"
+        },
+        {
+          "id": "cache-insight",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "id": "image-delivery-insight",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "score": 0.5,
+          "title": "Render-blocking requests"
+        }
+      ]
+    },
+    {
+      "file": "auditoria-semana15/evidencias/lighthouse/lighthouse_escritorio_run3.json",
+      "lighthouseVersion": "13.7.0",
+      "requestedUrl": "http://127.0.0.1:4173/app",
+      "finalUrl": "http://127.0.0.1:4173/app",
+      "fetchTime": "2026-12-10T14:34:47.071Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "bestPractices": 1,
+        "seo": 0.92
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 302,
+        "largestContentfulPaintMs": 803,
+        "totalBlockingTimeMs": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndexMs": 321,
+        "timeToInteractiveMs": 813,
+        "totalByteWeight": 496485
+      },
+      "diagnostics": {
+        "mainThreadWorkMs": 129,
+        "bootupTimeMs": 1,
+        "unusedJsBytes": 150178,
+        "renderBlockingMs": 0
+      },
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "score": 0.98,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "score": 0,
+          "title": "Elements with visible text labels do not have matching accessible names."
+        },
+        {
+          "id": "unminified-javascript",
+          "score": 0.5,
+          "title": "Minify JavaScript"
+        },
+        {
+          "id": "unused-javascript",
+          "score": 0,
+          "title": "Reduce unused JavaScript"
+        },
+        {
+          "id": "robots-txt",
+          "score": 0,
+          "title": "robots.txt is not valid"
+        },
+        {
+          "id": "cache-insight",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "id": "image-delivery-insight",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "score": 0.5,
+          "title": "Render-blocking requests"
+        }
+      ]
+    }
+  ],
+  "median": {
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 0.92
+    },
+    "metrics": {
+      "firstContentfulPaintMs": 308,
+      "largestContentfulPaintMs": 792,
+      "totalBlockingTimeMs": 0,
+      "cumulativeLayoutShift": 0,
+      "speedIndexMs": 319,
+      "timeToInteractiveMs": 804
+    }
+  }
+}
